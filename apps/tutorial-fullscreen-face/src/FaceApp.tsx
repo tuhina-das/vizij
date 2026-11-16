@@ -12,7 +12,7 @@ import { usePoseHotkeys, POSE_HOTKEY_LAYOUT } from "./hooks/usePoseHotkeys";
 import "./styles.css";
 
 const faceAssetUrl = new URL(
-  "../../vizij-authoring/public/assets/Quori_Current_Extended.glb",
+  "../../vizij-authoring/public/assets/Hugo_Current.glb",
   import.meta.url,
 ).href;
 
@@ -95,9 +95,9 @@ function FaceRuntime() {
             throw new Error(`Control "${path}" must have a finite number.`);
           }
           setInput(path, { float: rawValue });
-          const controlMatch = new RegExp(
-            `^rig/${faceId}/(.+?)/value$`,
-          ).exec(path);
+          const controlMatch = new RegExp(`^rig/${faceId}/(.+?)/value$`).exec(
+            path,
+          );
           if (controlMatch) {
             const controlId = controlMatch[1]?.split("/").join("_");
             if (controlId?.startsWith("brow_")) {
@@ -202,6 +202,14 @@ function FaceRuntime() {
       );
     }
   }, [ready, controls]);
+
+  useEffect(() => {
+    if (!ready || !poseConfig) return;
+    const ids = new Set(
+      poseConfig.poses?.flatMap((p) => Object.keys(p.values)),
+    );
+    console.log("POSE IDS:\n" + [...ids].join("\n"));
+  }, [ready, poseConfig]);
 
   if (loading) {
     return (

@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "status": "provisional-derived-from-quori",
+  "description": "Derived from quori_mapping.json with face prefix swapped to hugo_latest_blender_export. Ranges and scales are Quori's; calibrate against Hugo.",
+  "ranges": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": [
+      0.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": [
+      -2.0,
+      2.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": [
+      -1.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": [
+      0.0,
+      1.0
+    ],
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": [
+      0.0,
+      1.0
+    ]
+  },
+  "targets": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": [
+      {
+        "feature": "jaw_open",
+        "scale": 1.0,
+        "offset": 0.0
+      },
+      {
+        "feature": "surprise",
+        "scale": 0.35,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": [
+      {
+        "feature": "smile",
+        "scale": 0.65,
+        "offset": 0.0
+      },
+      {
+        "feature": "frown",
+        "scale": -0.73,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": [
+      {
+        "feature": "smile",
+        "scale": 1.0,
+        "offset": 0.0
+      },
+      {
+        "feature": "frown",
+        "scale": -2.6,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": [
+      {
+        "feature": "smile",
+        "scale": 0.65,
+        "offset": 0.0
+      },
+      {
+        "feature": "frown",
+        "scale": -2.6,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": [
+      {
+        "feature": "frown",
+        "scale": -1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": [
+      {
+        "feature": "frown",
+        "scale": -1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": [
+      {
+        "feature": "frown",
+        "scale": -1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": [
+      {
+        "feature": "frown",
+        "scale": -1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 0.69,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 0.57,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 0.76,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 1.0,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": [
+      {
+        "feature": "brow_inner_pull",
+        "scale": 0.5,
+        "offset": 0.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": [
+      {
+        "feature": "right_eye_openness",
+        "scale": -1.0,
+        "offset": 1.0
+      }
+    ],
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": [
+      {
+        "feature": "left_eye_openness",
+        "scale": -1.0,
+        "offset": 1.0
+      }
+    ]
+  }
+}
