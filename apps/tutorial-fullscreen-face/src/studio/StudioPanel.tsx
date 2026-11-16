@@ -5,12 +5,15 @@ import "./studio.css";
 const API: string =
   (import.meta as any).env?.VITE_STUDIO_API ?? "http://localhost:8000";
 
+export type Rig = "hugo" | "quori";
+const RIG_NAMES: Rig[] = ["hugo", "quori"];
+
 type RobotDoc = {
   robot: string;
   mapping_status: string;
   controls: Record<string, number>;
 };
-type StudioResult = {
+export type StudioResult = {
   expression: string;
   seed: number;
   stem: string;
@@ -42,21 +45,37 @@ export type ApplyFn = (controls: Record<string, number>) => {
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const pct = (v: number) => `${Math.min(100, Math.abs(v) * 100)}%`;
 
+// Resolve a server-returned path against the API origin. Handles paths with
+// or without a leading slash, plus absolute URLs and data URIs.
+const imgUrl = (p: string) =>
+  /^(https?:|data:)/.test(p) ? p : `${API}${p.startsWith("/") ? "" : "/"}${p}`;
+
+const logImgError = (e: React.SyntheticEvent<HTMLImageElement>) =>
+  console.error("Face Studio image failed to load:", e.currentTarget.src);
+
 export function StudioPanel({
   faceId,
+  ready,
   apply,
+  rig,
+  onRigChange,
+  result,
+  onResult,
   children,
 }: {
   faceId: string;
+  ready: boolean;
   apply: ApplyFn;
+  rig: Rig;
+  onRigChange: (r: Rig) => void;
+  result: StudioResult | null;
+  onResult: (r: StudioResult | null) => void;
   children?: ReactNode;
 }) {
   const [text, setText] = useState("");
   const [seed, setSeed] = useState(0);
   const [server, setServer] = useState<ServerStatus | null>(null);
   const [job, setJob] = useState<Job | null>(null);
-  const [result, setResult] = useState<StudioResult | null>(null);
-  const [robot, setRobot] = useState("");
   const [autoApply, setAutoApply] = useState(true);
   const [message, setMessage] = useState<string | null>(null);
   const applyRef = useRef(apply);
@@ -82,33 +101,36 @@ export function StudioPanel({
     };
   }, []);
 
+  // Applies the controls for the currently selected rig.
   const applyResult = useCallback(
     (res: StudioResult) => {
-      const prefix = `rig/${faceId}/`;
-      const entry = Object.entries(res.robots).find(([, d]) =>
-        Object.keys(d.controls).some((p) => p.startsWith(prefix)),
-      );
-      if (!entry) {
+      const doc = res.robots[rig];
+      if (!doc) {
         setMessage(
-          `Loaded face is ${faceId}; this run made ${Object.keys(res.robots).join(", ")} controls, none for it.`,
+          `This run has no ${rig} controls (it made: ${Object.keys(res.robots).join(", ") || "none"}).`,
         );
         return;
       }
       try {
-        const r = applyRef.current(entry[1].controls);
-        setMessage(`Applied ${r.applied} ${entry[0]} controls to ${faceId}.`);
+        const r = applyRef.current(doc.controls);
+        setMessage(`Applied ${r.applied} ${rig} controls to ${faceId}.`);
       } catch (e) {
         setMessage(
           e instanceof Error ? e.message : "Could not apply controls.",
         );
       }
     },
-    [faceId],
+    [rig, faceId],
   );
 
+  // Auto-apply whenever the result, rig, or loaded face changes. Waits for
+  // the runtime to be ready (the provider remounts on rig switch), then one
+  // frame more so the runtime's neutral-pose staging has already run.
   useEffect(() => {
-    if (result && autoApply) applyResult(result);
-  }, [result, autoApply, applyResult]);
+    if (!result || !autoApply || !ready) return;
+    const id = requestAnimationFrame(() => applyResult(result));
+    return () => cancelAnimationFrame(id);
+  }, [result, autoApply, ready, applyResult]);
 
   const run = async () => {
     const expression = text.trim();
@@ -126,12 +148,7 @@ export function StudioPanel({
         const j: Job = await (await fetch(`${API}/api/jobs/${id}`)).json();
         setJob(j);
         if (j.status === "done" && j.result) {
-          const prefix = `rig/${faceId}/`;
-          const match = Object.entries(j.result.robots).find(([, d]) =>
-            Object.keys(d.controls).some((p) => p.startsWith(prefix)),
-          );
-          setRobot(match?.[0] ?? Object.keys(j.result.robots)[0] ?? "");
-          setResult(j.result);
+          onResult(j.result);
           break;
         }
         if (j.status === "error") break;
@@ -157,7 +174,7 @@ export function StudioPanel({
     URL.revokeObjectURL(a.href);
   };
 
-  const doc = result?.robots[robot];
+  const doc = result?.robots[rig];
   const stage =
     job?.stage === "loading"
       ? "Loading SDXL (first run only)…"
@@ -181,6 +198,21 @@ export function StudioPanel({
       <div>
         <h1>Face Studio</h1>
         <div className="chip">{serverText}</div>
+      </div>
+
+      <div>
+        <div className="tabs">
+          {RIG_NAMES.map((r) => (
+            <button
+              key={r}
+              className={r === rig ? "on" : ""}
+              onClick={() => onRigChange(r)}
+              title={`Show the ${r} rig`}
+            >
+              {r}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="row">
@@ -220,11 +252,19 @@ export function StudioPanel({
         <>
           <div className="imgs">
             <figure>
-              <img src={API + result.image} alt="SDXL output" />
+              <img
+                src={imgUrl(result.image)}
+                alt="SDXL output"
+                onError={logImgError}
+              />
               <figcaption>SDXL (seed {result.seed})</figcaption>
             </figure>
             <figure>
-              <img src={API + result.overlay} alt="Landmarks" />
+              <img
+                src={imgUrl(result.overlay)}
+                alt="Landmarks"
+                onError={logImgError}
+              />
               <figcaption>MediaPipe landmarks</figcaption>
             </figure>
           </div>
@@ -272,19 +312,20 @@ export function StudioPanel({
           </div>
 
           <div>
-            <h2>Robot controls</h2>
+            <h2>Robot controls ({rig})</h2>
             <div className="tabs">
               {Object.keys(result.robots).map((r) => (
                 <button
                   key={r}
-                  className={r === robot ? "on" : ""}
-                  onClick={() => setRobot(r)}
+                  className={r === rig ? "on" : ""}
+                  onClick={() => onRigChange(r as Rig)}
+                  disabled={!RIG_NAMES.includes(r as Rig)}
                 >
                   {r}
                 </button>
               ))}
             </div>
-            {doc && (
+            {doc ? (
               <>
                 <table>
                   <tbody>
@@ -304,6 +345,8 @@ export function StudioPanel({
                   <pre>{JSON.stringify(doc, null, 2)}</pre>
                 </details>
               </>
+            ) : (
+              <div className="chip">No {rig} mapping in this run.</div>
             )}
           </div>
         </>

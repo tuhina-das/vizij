@@ -8,27 +8,56 @@ import {
 } from "@vizij/runtime-react";
 import { useMouseGaze } from "./hooks/useMouseGaze";
 import { StudioPanel } from "./studio/StudioPanel";
-import type { ApplyFn } from "./studio/StudioPanel";
+import type { ApplyFn, Rig, StudioResult } from "./studio/StudioPanel";
 import "./styles.css";
 
-const faceAssetUrl = new URL(
+const hugoAssetUrl = new URL(
   "../../vizij-authoring/public/assets/Hugo_Current.glb",
   import.meta.url,
 ).href;
 
-const assetBundle: VizijAssetBundle = {
-  namespace: "fullscreen-face",
-  glb: {
-    kind: "url",
-    src: faceAssetUrl,
-    aggressiveImport: true,
+// TODO: point this at the real Quori GLB.
+const quoriAssetUrl = new URL(
+  "../../vizij-authoring/public/assets/Quori_Current.glb",
+  import.meta.url,
+).href;
+
+const RIGS: Record<Rig, VizijAssetBundle> = {
+  hugo: {
+    namespace: "fullscreen-face",
+    glb: {
+      kind: "url",
+      src: hugoAssetUrl,
+      aggressiveImport: true,
+    },
+    pose: {
+      stageNeutralFilter: (_id, path) => !path.includes("/color/"),
+    },
   },
-  pose: {
-    stageNeutralFilter: (_id, path) => !path.includes("/color/"),
+  quori: {
+    namespace: "fullscreen-face-quori",
+    glb: {
+      kind: "url",
+      src: quoriAssetUrl,
+      aggressiveImport: true,
+    },
+    pose: {
+      stageNeutralFilter: (_id, path) => !path.includes("/color/"),
+    },
   },
 };
 
-function FaceRuntime() {
+function FaceRuntime({
+  rig,
+  onRigChange,
+  result,
+  onResult,
+}: {
+  rig: Rig;
+  onRigChange: (r: Rig) => void;
+  result: StudioResult | null;
+  onResult: (r: StudioResult | null) => void;
+}) {
   const runtime = useVizijRuntime();
   const {
     ready,
@@ -150,7 +179,15 @@ function FaceRuntime() {
 
   return (
     <div className="studio">
-      <StudioPanel faceId={faceId} apply={applyControls}>
+      <StudioPanel
+        faceId={faceId}
+        ready={ready}
+        apply={applyControls}
+        rig={rig}
+        onRigChange={onRigChange}
+        result={result}
+        onResult={onResult}
+      >
         <div>
           <details>
             <summary>Apply a JSON file instead</summary>
@@ -186,9 +223,19 @@ function FaceRuntime() {
 }
 
 export function FaceApp() {
+  // rig and result live above the provider so they survive the remount
+  // that happens when the rig changes (key={rig}).
+  const [rig, setRig] = useState<Rig>("hugo");
+  const [result, setResult] = useState<StudioResult | null>(null);
+
   return (
-    <VizijRuntimeProvider assetBundle={assetBundle} autostart>
-      <FaceRuntime />
+    <VizijRuntimeProvider key={rig} assetBundle={RIGS[rig]} autostart>
+      <FaceRuntime
+        rig={rig}
+        onRigChange={setRig}
+        result={result}
+        onResult={setResult}
+      />
     </VizijRuntimeProvider>
   );
 }
