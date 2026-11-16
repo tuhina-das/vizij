@@ -20,7 +20,7 @@ except ModuleNotFoundError as error:
     raise
 
 from face_features import calculate_expression_features
-from pipeline.retarget import map_features
+from retarget import map_features
 
 
 def detect_landmarks(

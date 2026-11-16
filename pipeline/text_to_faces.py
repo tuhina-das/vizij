@@ -31,7 +31,7 @@ def main() -> None:
     parser.add_argument("expressions", nargs="*")
     parser.add_argument("--file", type=Path, help="One expression per line, # for comments")
     parser.add_argument("--robots", nargs="+", help="Default: every *_mapping.json found")
-    parser.add_argument("--output-dir", type=Path, default=here / "outputs" / "gen_images")
+    parser.add_argument("--output-dir", type=Path, default=here / "outputs" / "gen_images_final")
     parser.add_argument("--model", type=Path, default=here / "models" / "face_landmarker.task")
     parser.add_argument("--steps", type=int, default=30)
     parser.add_argument("--seed", type=int, default=0)

@@ -58,7 +58,7 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path(__file__).with_name("outputs") / "gen_images",
+        default=Path(__file__).with_name("outputs") / "gen_images_final",
     )
     parser.add_argument(
         "--model",

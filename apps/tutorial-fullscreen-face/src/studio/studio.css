@@ -1,0 +1,163 @@
+.studio {
+  display: grid;
+  grid-template-columns: 440px minmax(0, 1fr);
+  height: 100vh;
+  background: #0b0e0b;
+  color: #d8e6d8;
+  font:
+    14px/1.4 system-ui,
+    sans-serif;
+}
+.studio .stage {
+  position: relative;
+  min-width: 0;
+  height: 100vh;
+}
+.studio .stage .fullscreen {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+}
+.sp {
+  overflow-y: auto;
+  padding: 16px;
+  border-right: 1px solid #243024;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sp h1 {
+  margin: 0;
+  font-size: 18px;
+}
+.sp h2 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8fb08f;
+}
+.sp .row {
+  display: flex;
+  gap: 8px;
+}
+.sp input[type="text"],
+.sp input[type="number"] {
+  background: #131a13;
+  color: inherit;
+  border: 1px solid #2f4a2f;
+  border-radius: 6px;
+  padding: 8px;
+  min-width: 0;
+}
+.sp input[type="text"] {
+  flex: 1;
+}
+.sp input[type="number"] {
+  width: 64px;
+}
+.sp button {
+  background: #2f7d32;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.sp button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.sp button.ghost {
+  background: #1c281c;
+  border: 1px solid #2f4a2f;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+.sp .chip {
+  font-size: 12px;
+  color: #8fb08f;
+}
+.sp .err {
+  color: #ff8a80;
+  white-space: pre-wrap;
+}
+.sp .bar {
+  height: 6px;
+  background: #1c281c;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.sp .bar > i {
+  display: block;
+  height: 100%;
+  background: #66bb6a;
+}
+.sp .imgs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.sp .imgs img {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #243024;
+}
+.sp .imgs figcaption {
+  font-size: 11px;
+  color: #8fb08f;
+}
+.sp figure {
+  margin: 0;
+}
+.sp .feat {
+  display: grid;
+  grid-template-columns: 150px 1fr 48px;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+}
+.sp .feat .bar.neg > i {
+  background: #ef9a9a;
+}
+.sp table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.sp td {
+  padding: 2px 4px;
+  border-bottom: 1px solid #1c281c;
+  word-break: break-all;
+}
+.sp td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.sp .tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.sp .tabs button {
+  background: #1c281c;
+  border: 1px solid #2f4a2f;
+  padding: 3px 10px;
+}
+.sp .tabs button.on {
+  background: #2f7d32;
+}
+.sp pre {
+  max-height: 240px;
+  overflow: auto;
+  background: #101610;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+.sp details summary {
+  cursor: pointer;
+  color: #8fb08f;
+}
