@@ -1,6 +1,6 @@
 """Discover robot mapping files and apply all of them to one feature set.
 
-Drop a `<robot>_mapping.json` next to this file (same schema as
+Drop a `<robot>_mapping.json` into mappings/ (same schema as
 quori_mapping.json) and that robot is picked up automatically.
 """
 
@@ -10,16 +10,17 @@ import json
 from pathlib import Path
 from typing import Any
 
-from pipeline.retarget import map_features
+from retarget import map_features
 
 PIPELINE_DIR = Path(__file__).resolve().parent
+MAPPINGS_DIR = PIPELINE_DIR / "mappings"
 SUFFIX = "_mapping.json"
 
 
 def load_mappings(robots: list[str] | None = None) -> dict[str, dict[str, Any]]:
     mappings = {
         path.name[: -len(SUFFIX)]: json.loads(path.read_text())
-        for path in sorted(PIPELINE_DIR.glob(f"*{SUFFIX}"))
+        for path in sorted(MAPPINGS_DIR.glob(f"*{SUFFIX}"))
     }
     if robots:
         missing = [r for r in robots if r not in mappings]
@@ -30,7 +31,7 @@ def load_mappings(robots: list[str] | None = None) -> dict[str, dict[str, Any]]:
             )
         mappings = {r: mappings[r] for r in robots}
     if not mappings:
-        raise SystemExit(f"No *{SUFFIX} files found in {PIPELINE_DIR}.")
+        raise SystemExit(f"No *{SUFFIX} files found in {MAPPINGS_DIR}.")
     return mappings
 
 

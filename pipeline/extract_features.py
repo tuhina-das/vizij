@@ -86,7 +86,7 @@ def main() -> None:
     width, height, landmarks, blendshapes = detect_landmarks(args.image, args.model)
     points = [(x, y) for x, y, _ in landmarks]
     features = calculate_expression_features(points, blendshapes)
-    mapping_path = Path(__file__).with_name("quori_mapping.json")
+    mapping_path = Path(__file__).with_name("mappings") / "quori_mapping.json"
     mapping = json.loads(mapping_path.read_text())
     document = {
         "schema_version": 2,
