@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "status": "provisional-toasty-draft",
+  "description": "Hand-written draft for toasty_latest_blender_export, built from Quori's structure and Toasty's control ids. Directions and scales are guesses: calibrate each against the rendered face. Brow vertical position and eye gaze are not mapped yet (their translation controls were not in the list). L-named controls use the opposite-side feature, following the Quori convention; verify with an asymmetric prompt like 'winking'.",
+  "ranges": {
+    "rig/toasty_latest_blender_export/propsrig/mouth/jawud/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/jawud/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/bottom_teeth/jawud/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/plane/jawud/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/facegeo/jaw/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouth/lmouthu/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouth/rmouthu/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/lmouthu/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/rmouthu/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/l_lidgeo/lmouthu/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/r_lidgeo/rmouthu/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouth/lmouthd/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouth/rmouthd/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/lmouthd/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/rmouthd/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/l_tlid/lid_updn/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/r_tlid/lid_updn/value": [
+      0.0, 1.0
+    ],
+    "rig/toasty_latest_blender_export/propsrig/lbrow/bendup/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/lbrow/benddn/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/rbrow/bendup/value": [0.0, 1.0],
+    "rig/toasty_latest_blender_export/propsrig/rbrow/benddn/value": [0.0, 1.0]
+  },
+  "targets": {
+    "rig/toasty_latest_blender_export/propsrig/mouth/jawud/value": [
+      { "feature": "jaw_open", "scale": 1.0, "offset": 0.0 },
+      { "feature": "surprise", "scale": 0.35, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/jawud/value": [
+      { "feature": "jaw_open", "scale": 1.0, "offset": 0.0 },
+      { "feature": "surprise", "scale": 0.35, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/bottom_teeth/jawud/value": [
+      { "feature": "jaw_open", "scale": 1.0, "offset": 0.0 },
+      { "feature": "surprise", "scale": 0.35, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/plane/jawud/value": [
+      { "feature": "jaw_open", "scale": 1.0, "offset": 0.0 },
+      { "feature": "surprise", "scale": 0.35, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/facegeo/jaw/value": [
+      { "feature": "jaw_open", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouth/lmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouth/rmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/lmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/rmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/l_lidgeo/lmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/r_lidgeo/rmouthu/value": [
+      { "feature": "smile", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouth/lmouthd/value": [
+      { "feature": "frown", "scale": 5.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouth/rmouthd/value": [
+      { "feature": "frown", "scale": 5.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/lmouthd/value": [
+      { "feature": "frown", "scale": 5.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/mouthblack/rmouthd/value": [
+      { "feature": "frown", "scale": 5.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/l_tlid/lid_updn/value": [
+      { "feature": "right_eye_openness", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/r_tlid/lid_updn/value": [
+      { "feature": "left_eye_openness", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/lbrow/bendup/value": [
+      { "feature": "brow_inner_pull", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/lbrow/benddn/value": [
+      { "feature": "right_brow_raise", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/rbrow/bendup/value": [
+      { "feature": "brow_inner_pull", "scale": 1.0, "offset": 0.0 }
+    ],
+    "rig/toasty_latest_blender_export/propsrig/rbrow/benddn/value": [
+      { "feature": "left_brow_raise", "scale": 1.0, "offset": 0.0 }
+    ]
+  }
+}

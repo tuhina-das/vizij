@@ -18,7 +18,12 @@ const hugoAssetUrl = new URL(
 
 // TODO: point this at the real Quori GLB.
 const quoriAssetUrl = new URL(
-  "../../vizij-authoring/public/assets/Quori_Current.glb",
+  "../../vizij-authoring/public/assets/REPLACE_WITH_QUORI.glb",
+  import.meta.url,
+).href;
+
+const toastyAssetUrl = new URL(
+  "../../vizij-authoring/public/assets/Toasty_Current.glb",
   import.meta.url,
 ).href;
 
@@ -45,6 +50,107 @@ const RIGS: Record<Rig, VizijAssetBundle> = {
       stageNeutralFilter: (_id, path) => !path.includes("/color/"),
     },
   },
+  toasty: {
+    namespace: "fullscreen-face-toasty",
+    glb: {
+      kind: "url",
+      src: toastyAssetUrl,
+      aggressiveImport: true,
+    },
+    pose: {
+      stageNeutralFilter: (_id, path) => !path.includes("/color/"),
+    },
+  },
+};
+
+type SetInput = ReturnType<typeof useVizijRuntime>["setInput"];
+
+// Paths below are relative to rig/<faceId>/. Any other path can be typed in.
+const PROBE_SUGGESTIONS = [
+  "propsrig/l_tlid/lid_updn/value",
+  "propsrig/l_tlid/curveup/value",
+  "propsrig/l_tlid/curvedn/value",
+  "propsrig/l_blid/lid_updn/value",
+  "propsrig/l_blid/curveup/value",
+  "propsrig/l_blid/curvedn/value",
+  "propsrig/l_lidgeo/lmouthu/value",
+  "propsrig/l_lidgeo/opacity/value",
+  "propsrig/l_sclera/opacity/value",
+  "propsrig/l_iris/opacity/value",
+  "propsrig/l_pupil/opacity/value",
+  "propsrig/r_tlid/lid_updn/value",
+  "propsrig/r_blid/lid_updn/value",
+  "propsrig/r_lidgeo/rmouthu/value",
+  "propsrig/r_lidgeo/opacity/value",
+  "propsrig/lbrow/bendup/value",
+  "propsrig/lbrow/benddn/value",
+  "propsrig/lbrow/innerthick/value",
+  "propsrig/lbrow/midthick/value",
+  "propsrig/lbrow/outterthick/value",
+  "propsrig/facegeo/jaw/value",
+  "propsrig/facegeo/round/value",
+  "propsrig/facegeo/fullscreen/value",
+  "propsrig/mouth/jawud/value",
+  "propsrig/mouth/lmouthu/value",
+  "propsrig/mouth/lmouthd/value",
+];
+
+// Drag one control through its range to see what it actually does.
+function ControlProbe({
+  faceId,
+  setInput,
+  onReset,
+}: {
+  faceId: string;
+  setInput: SetInput;
+  onReset: () => void;
+}) {
+  const [suffix, setSuffix] = useState(PROBE_SUGGESTIONS[0]);
+  const [value, setValue] = useState(0);
+  const drive = (v: number) => {
+    setValue(v);
+    setInput(`rig/${faceId}/${suffix}`, { float: v });
+  };
+  return (
+    <details>
+      <summary>Control probe</summary>
+      <input
+        name="probe-path"
+        list="probe-controls"
+        value={suffix}
+        onChange={(e) => setSuffix(e.target.value)}
+        style={{ width: "100%" }}
+      />
+      <datalist id="probe-controls">
+        {PROBE_SUGGESTIONS.map((s) => (
+          <option key={s} value={s} />
+        ))}
+      </datalist>
+      <input
+        name="probe-value"
+        type="range"
+        min={-1}
+        max={2}
+        step={0.01}
+        value={value}
+        onChange={(e) => drive(Number(e.target.value))}
+        style={{ width: "100%" }}
+      />
+      <div className="chip">
+        {suffix} = {value.toFixed(2)}
+      </div>
+      <button className="ghost" onClick={onReset}>
+        Reset to neutral
+      </button>
+    </details>
+  );
+}
+
+// Known face ids per rig, used only if the runtime doesn't report one.
+const RIG_FACE_IDS: Record<Rig, string> = {
+  hugo: "hugo_latest_blender_export",
+  quori: "quori_latest",
+  toasty: "toasty_latest_blender_export",
 };
 
 function FaceRuntime({
@@ -65,9 +171,30 @@ function FaceRuntime({
     error,
     stagePoseNeutral,
     assetBundle,
-    faceId,
+    faceId: runtimeFaceId,
     setInput,
   } = runtime;
+  // The runtime can report no face id for some bundles (seen with Toasty), so
+  // fall back to the bundle metadata, then to the known id for the rig.
+  const metaFaceId = (
+    assetBundle.bundle?.metadata as Record<string, unknown> | undefined
+  )?.faceId;
+  const faceId: string =
+    runtimeFaceId ??
+    (typeof metaFaceId === "string" ? metaFaceId : undefined) ??
+    RIG_FACE_IDS[rig];
+
+  useEffect(() => {
+    if (ready) {
+      console.log("[face-studio]", {
+        rig,
+        runtimeFaceId,
+        metaFaceId,
+        usingFaceId: faceId,
+        metadata: assetBundle.bundle?.metadata,
+      });
+    }
+  }, [ready, rig, runtimeFaceId, metaFaceId, faceId, assetBundle]);
   const gazeRef = useMouseGaze(ready, { flipX: true });
   const [fileStatus, setFileStatus] = useState<string | null>(null);
 
@@ -199,6 +326,11 @@ function FaceRuntime({
             {fileStatus && <div className="chip">{fileStatus}</div>}
           </details>
         </div>
+        <ControlProbe
+          faceId={faceId}
+          setInput={setInput}
+          onReset={stagePoseNeutral}
+        />
       </StudioPanel>
       <div className="stage">
         <div className="fullscreen">

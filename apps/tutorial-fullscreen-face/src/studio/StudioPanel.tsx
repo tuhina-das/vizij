@@ -5,8 +5,8 @@ import "./studio.css";
 const API: string =
   (import.meta as any).env?.VITE_STUDIO_API ?? "http://localhost:8000";
 
-export type Rig = "hugo" | "quori";
-const RIG_NAMES: Rig[] = ["hugo", "quori"];
+export type Rig = "hugo" | "quori" | "toasty";
+const RIG_NAMES: Rig[] = ["hugo", "quori", "toasty"];
 
 type RobotDoc = {
   robot: string;
@@ -255,6 +255,7 @@ export function StudioPanel({
               <img
                 src={imgUrl(result.image)}
                 alt="SDXL output"
+                crossOrigin="anonymous"
                 onError={logImgError}
               />
               <figcaption>SDXL (seed {result.seed})</figcaption>
@@ -263,6 +264,7 @@ export function StudioPanel({
               <img
                 src={imgUrl(result.overlay)}
                 alt="Landmarks"
+                crossOrigin="anonymous"
                 onError={logImgError}
               />
               <figcaption>MediaPipe landmarks</figcaption>
