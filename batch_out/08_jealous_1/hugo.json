@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/exaggerated_unambiguously_jealous_sideways_glare_narrowed_eyes_one_eyebrow_raised_lips_pursed.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.008311,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.010786,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.038804,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.038907,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.015038,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.015038,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.015038,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.015038,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.021988,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.015172,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.021988,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.012533,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.021988,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.016711,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.021988,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.010994,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

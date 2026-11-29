@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/exaggerated_unambiguously_startled_gasping_expression_mouth_open_in_an_o_wide_eyes.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.775644,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": -0.129837,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.463037,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.463198,
+    "rig/quori_latest/mouth/smile": -0.054803,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.178268,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.178268,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.178268,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.178268,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.898527,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.619984,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.898527,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.51216,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.898527,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.682881,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.898527,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.449263,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

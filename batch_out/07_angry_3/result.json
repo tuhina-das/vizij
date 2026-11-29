@@ -1,0 +1,45 @@
+{
+  "expression": "Angry",
+  "variant": 3,
+  "prompt": "older woman, screaming with rage, mouth wide open, brows lowered and furrowed, eyes narrowed and glaring",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.147
+    }
+  ],
+  "features": {
+    "mouth_open": 0.823209,
+    "smile": 0.054139,
+    "frown": 0.009595,
+    "surprise": 0.287968,
+    "fear": 0.030471,
+    "disgust": 0.003232,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.526512,
+    "right_brow_raise": 0.620343,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.020605,
+    "left_brow_outer_vertical": -0.181299,
+    "right_brow_inner_vertical": 0.187734,
+    "right_brow_outer_vertical": 0.164122,
+    "brow_inner_pull": 0.939239,
+    "jaw_open": 0.98582
+  },
+  "blendshapes": {
+    "eyeLookUpLeft": 0.60426742,
+    "eyeLookUpRight": 0.56417722,
+    "mouthUpperUpRight": 0.50285554,
+    "mouthUpperUpLeft": 0.48379305,
+    "eyeSquintLeft": 0.48348206,
+    "jawOpen": 0.28796843,
+    "browOuterUpLeft": 0.20201734,
+    "browDownRight": 0.1878477,
+    "mouthLowerDownRight": 0.12873955,
+    "eyeLookOutLeft": 0.12145819,
+    "mouthShrugUpper": 0.09077717,
+    "eyeLookInRight": 0.07787939
+  }
+}

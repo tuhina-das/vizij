@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/middle_aged_man_cringing_in_embarrassment_chin_tucked_eyes_looking_away_and_downward_eyebrows_raised_lips_tightly_pressed_with_the_corners_pulled_down_bright_red_blush_across_the_cheeks.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.029284,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": 0.01325,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": 0.009625,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.000373,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.007285,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.007285,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.007285,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.007285,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.69,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.57,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.76,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.5,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

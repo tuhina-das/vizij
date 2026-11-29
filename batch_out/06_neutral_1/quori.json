@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/neutral_relaxed_face_looking_straight_at_the_camera_no_expression.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.011725,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": 0.003572,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.00634,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.011414,
+    "rig/quori_latest/mouth/smile": 0.012012,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.008014,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.008014,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.008014,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.008014,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.185902,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.128272,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.185902,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.105964,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.185902,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.141286,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.185902,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.092951,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

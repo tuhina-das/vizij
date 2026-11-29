@@ -1,0 +1,39 @@
+{
+  "expression": "Sad",
+  "variant": 1,
+  "prompt": "Exaggerated unambiguously sad pout",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.016411,
+    "smile": 0.000487,
+    "frown": 0.074227,
+    "surprise": 0.011405,
+    "fear": 0.008779,
+    "disgust": 0.069304,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.807123,
+    "right_brow_raise": 0.88193,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.002042,
+    "left_brow_outer_vertical": -0.558433,
+    "right_brow_inner_vertical": 0.000949,
+    "right_brow_outer_vertical": -0.260454,
+    "brow_inner_pull": 0.025709,
+    "jaw_open": 0.020772
+  },
+  "blendshapes": {
+    "browOuterUpLeft": 0.56058455,
+    "eyeSquintLeft": 0.42883408,
+    "eyeSquintRight": 0.41784588,
+    "eyeLookInRight": 0.30340847,
+    "eyeLookOutLeft": 0.28844211,
+    "browOuterUpRight": 0.26559541,
+    "eyeLookUpRight": 0.17571069,
+    "eyeLookUpLeft": 0.16644979,
+    "mouthShrugUpper": 0.1250017,
+    "mouthFrownRight": 0.09194385,
+    "mouthShrugLower": 0.07662857,
+    "mouthPucker": 0.06930409
+  }
+}

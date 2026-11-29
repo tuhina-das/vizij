@@ -1,0 +1,39 @@
+{
+  "expression": "Sad",
+  "variant": 3,
+  "prompt": "Exaggerated unambiguously mournful frown, eyes downcast, trembling lower lip",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.013176,
+    "smile": 0.002842,
+    "frown": 0.055219,
+    "surprise": 0.010722,
+    "fear": 0.006373,
+    "disgust": 0.011485,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.760185,
+    "right_brow_raise": 0.759014,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.010847,
+    "left_brow_outer_vertical": -0.358971,
+    "right_brow_inner_vertical": 0.011363,
+    "right_brow_outer_vertical": -0.18778,
+    "brow_inner_pull": 0.06328,
+    "jaw_open": 0.016719
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.43796068,
+    "eyeSquintRight": 0.43540511,
+    "browOuterUpLeft": 0.3711116,
+    "eyeLookInRight": 0.32114232,
+    "eyeLookOutLeft": 0.30660695,
+    "eyeLookUpLeft": 0.30659497,
+    "eyeLookUpRight": 0.2780802,
+    "browOuterUpRight": 0.20043637,
+    "mouthShrugUpper": 0.06244364,
+    "mouthFrownRight": 0.05737602,
+    "eyeBlinkLeft": 0.05626141,
+    "eyeBlinkRight": 0.05383691
+  }
+}

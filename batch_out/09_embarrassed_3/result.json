@@ -1,0 +1,43 @@
+{
+  "expression": "Embarrassed",
+  "variant": 3,
+  "prompt": "older woman, awkward and sheepish, nose scrunched, brows raised worriedly, mouth pulled into a tight grimace, flushed cheeks, eyes avoiding the camera",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.488
+    }
+  ],
+  "features": {
+    "mouth_open": 0.03276,
+    "smile": 0.001359,
+    "frown": 0.000196,
+    "surprise": 0.019319,
+    "fear": 0.014147,
+    "disgust": 0.005294,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.844159,
+    "right_brow_raise": 0.830953,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.010009,
+    "left_brow_outer_vertical": -0.664984,
+    "right_brow_inner_vertical": -0.00997,
+    "right_brow_outer_vertical": -0.485954,
+    "brow_inner_pull": 0.010457,
+    "jaw_open": 0.039251
+  },
+  "blendshapes": {
+    "browOuterUpLeft": 0.66703695,
+    "eyeSquintLeft": 0.6037544,
+    "browOuterUpRight": 0.48804584,
+    "eyeLookUpLeft": 0.35848537,
+    "eyeLookUpRight": 0.34065726,
+    "eyeLookInRight": 0.33113453,
+    "eyeLookOutLeft": 0.2974934,
+    "eyeSquintRight": 0.23507209,
+    "mouthPressRight": 0.21357958,
+    "mouthPressLeft": 0.10123445
+  }
+}

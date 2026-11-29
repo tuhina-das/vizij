@@ -7,6 +7,63 @@ import re
 import sys
 from pathlib import Path
 
+# --------------------------------------------------------------------------
+# Prompt settings. Kept at module level so server.py can import and reuse them:
+#   from generate_faces import build_prompt, build_negative_prompt, GUIDANCE_SCALE
+# --------------------------------------------------------------------------
+
+# The expression comes FIRST: SDXL's text encoders weight early tokens most, and
+# each encoder reads only 77 tokens, so anything past that is silently cut off.
+PROMPT_TEMPLATE = (
+    "{expression}, {intensity}close-up front-facing portrait photograph of a person, "
+    "realistic eyes and lips, natural skin texture, head upright, "
+    "entire face and eyebrows visible, even lighting, plain gray background"
+)
+
+NEGATIVE_BASE = (
+    "cartoon, illustration, profile view, side view, hands, cropped face, tilted head, "
+    "airbrushed skin, smooth plastic skin, heavy makeup, beauty retouching"
+)
+# SDXL drifts toward smiling stock-photo faces, so push against smiles for
+# every expression that isn't meant to be happy, and against flatness for happy.
+NEGATIVE_NOT_HAPPY = "smiling, grin, laughing, cheerful, pleasant expression"
+NEGATIVE_HAPPY = "frowning, sad, neutral expression, serious, blank stare"
+NEGATIVE_NEUTRAL = "extreme expression, grimace, strong emotion"
+
+HAPPY_WORDS = ("happy", "joy", "laugh", "grin", "smil", "delight", "ecstatic", "beaming", "cheerful", "glee")
+NEUTRAL_WORDS = ("neutral", "blank", "expressionless", "emotionless")
+
+# diffusers' default is 5.0. Higher makes SDXL follow the expression more
+# strictly; much above ~10 starts to look oversaturated and plastic.
+GUIDANCE_SCALE = 8.0
+CLIP_TOKEN_LIMIT = 77
+
+
+def _has(text: str, words) -> bool:
+    t = text.lower()
+    return any(w in t for w in words)
+
+
+def build_prompt(expression: str) -> str:
+    neutral = _has(expression, NEUTRAL_WORDS)
+    return PROMPT_TEMPLATE.format(
+        expression=expression.strip().rstrip(",."),
+        intensity="" if neutral else "extreme facial expression, ",
+    )
+
+
+def build_negative_prompt(expression: str, extra: str = "") -> str:
+    parts = [NEGATIVE_BASE]
+    if _has(expression, NEUTRAL_WORDS):
+        parts.append(NEGATIVE_NEUTRAL)
+    elif _has(expression, HAPPY_WORDS):
+        parts.append(NEGATIVE_HAPPY)
+    else:
+        parts.append(NEGATIVE_NOT_HAPPY)
+    if extra:
+        parts.append(extra)
+    return ", ".join(parts)
+
 
 def load_pipeline():
     try:
@@ -79,6 +136,17 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--width", type=int, default=1024)
     parser.add_argument("--height", type=int, default=1024)
+    parser.add_argument(
+        "--guidance",
+        type=float,
+        default=GUIDANCE_SCALE,
+        help="Classifier-free guidance scale (diffusers default is 5.0).",
+    )
+    parser.add_argument(
+        "--negative",
+        default="",
+        help="Extra terms to add to every negative prompt.",
+    )
     args = parser.parse_args()
 
     expressions = list(args.expressions)
@@ -95,14 +163,16 @@ def main() -> None:
 
     pipe, torch = load_pipeline()
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    negative_prompt = "cartoon, profile view, side view, hands, cropped face, tilted head"
     for index, expression in enumerate(expressions):
-        prompt = (
-            f"Realistic close-up portrait of an adult with a {expression} expression, "
-            "natural facial anatomy, realistic eyes and lips, natural skin texture, "
-            "facing directly toward the camera, head upright, "
-            "entire face and eyebrows visible, soft even lighting, plain gray background"
-        )
+        prompt = build_prompt(expression)
+        negative_prompt = build_negative_prompt(expression, args.negative)
+        n_tokens = len(pipe.tokenizer(prompt).input_ids)
+        if n_tokens > CLIP_TOKEN_LIMIT:
+            print(
+                f"  WARNING: prompt is {n_tokens} tokens; SDXL only reads the first "
+                f"{CLIP_TOKEN_LIMIT}, so the end is ignored. Shorten the expression.",
+                flush=True,
+            )
         print(f"[{index + 1}/{len(expressions)}] Generating: {expression}", flush=True)
         result = pipe(
             prompt,
@@ -110,6 +180,7 @@ def main() -> None:
             width=args.width,
             height=args.height,
             num_inference_steps=args.steps,
+            guidance_scale=args.guidance,
             generator=torch.Generator("cpu").manual_seed(args.seed + index),
         )
         output_path = args.output_dir / f"{safe_name(expression)}.png"

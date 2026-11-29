@@ -1,0 +1,39 @@
+{
+  "expression": "Frightened",
+  "variant": 3,
+  "prompt": "Exaggerated unambiguously fearful cowering expression, trembling lips, wide eyes",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.042865,
+    "smile": 0.000296,
+    "frown": 0.1904,
+    "surprise": 0.011749,
+    "fear": 0.007456,
+    "disgust": 0.029416,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.569335,
+    "right_brow_raise": 0.643523,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.149751,
+    "left_brow_outer_vertical": 0.103499,
+    "right_brow_inner_vertical": 0.326894,
+    "right_brow_outer_vertical": 0.318023,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.055951
+  },
+  "blendshapes": {
+    "eyeSquintRight": 0.4425261,
+    "eyeSquintLeft": 0.43163899,
+    "eyeLookOutLeft": 0.34996909,
+    "browDownRight": 0.32700938,
+    "eyeLookUpLeft": 0.27170885,
+    "eyeLookUpRight": 0.2603237,
+    "mouthFrownRight": 0.20079978,
+    "mouthFrownLeft": 0.17999969,
+    "browDownLeft": 0.14986673,
+    "eyeLookInRight": 0.07521267,
+    "eyeLookOutRight": 0.07215253,
+    "mouthShrugLower": 0.05336939
+  }
+}

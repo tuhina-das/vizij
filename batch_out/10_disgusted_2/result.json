@@ -1,0 +1,39 @@
+{
+  "expression": "Disgusted",
+  "variant": 2,
+  "prompt": "Exaggerated unambiguously revolted grimace, eyes squinting, mouth pulled down at the corners",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.052522,
+    "smile": 0.146454,
+    "frown": 0.032127,
+    "surprise": 0.008126,
+    "fear": 0.005285,
+    "disgust": 0.002559,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.60764,
+    "right_brow_raise": 0.636602,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.229862,
+    "left_brow_outer_vertical": 0.220974,
+    "right_brow_inner_vertical": 0.205789,
+    "right_brow_outer_vertical": 0.196375,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.074232
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.50623709,
+    "mouthStretchLeft": 0.48149195,
+    "mouthStretchRight": 0.47998145,
+    "eyeSquintRight": 0.31511176,
+    "browDownLeft": 0.2317151,
+    "browDownRight": 0.20764196,
+    "mouthSmileLeft": 0.15923265,
+    "mouthSmileRight": 0.13367471,
+    "eyeLookUpLeft": 0.1190504,
+    "eyeLookOutRight": 0.10594781,
+    "eyeLookUpRight": 0.10233032,
+    "eyeBlinkLeft": 0.09498395
+  }
+}

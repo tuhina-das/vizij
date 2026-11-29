@@ -1,0 +1,38 @@
+{
+  "expression": "Surprise",
+  "variant": 2,
+  "prompt": "Exaggerated unambiguously shocked astonished face, eyes wide open, eyebrows raised high, jaw dropped",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.00872,
+    "smile": 3.5e-05,
+    "frown": 0.01112,
+    "surprise": 0.020508,
+    "fear": 0.013557,
+    "disgust": 0.029807,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.70608,
+    "right_brow_raise": 0.678993,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.059168,
+    "left_brow_outer_vertical": -0.008279,
+    "right_brow_inner_vertical": 0.053755,
+    "right_brow_outer_vertical": -0.006618,
+    "brow_inner_pull": 0.331572,
+    "jaw_open": 0.010953
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.48167086,
+    "eyeLookUpRight": 0.31281435,
+    "eyeLookUpLeft": 0.31022492,
+    "eyeSquintRight": 0.26236433,
+    "eyeLookOutLeft": 0.21912578,
+    "eyeLookInRight": 0.19926785,
+    "mouthRollLower": 0.07636099,
+    "browOuterUpLeft": 0.07459382,
+    "browOuterUpRight": 0.06751865,
+    "browDownLeft": 0.06631441,
+    "browDownRight": 0.0609008
+  }
+}

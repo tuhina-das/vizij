@@ -1,0 +1,39 @@
+{
+  "expression": "Neutral",
+  "variant": 3,
+  "prompt": "Plain emotionless face, completely neutral, mouth closed",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.014571,
+    "smile": 0.006148,
+    "frown": 0.025988,
+    "surprise": 0.005715,
+    "fear": 0.004458,
+    "disgust": 0.005565,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.782219,
+    "right_brow_raise": 0.761357,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.007317,
+    "left_brow_outer_vertical": -0.31474,
+    "right_brow_inner_vertical": 0.004724,
+    "right_brow_outer_vertical": -0.185361,
+    "brow_inner_pull": 0.051233,
+    "jaw_open": 0.018143
+  },
+  "blendshapes": {
+    "eyeSquintRight": 0.51204574,
+    "eyeSquintLeft": 0.46777141,
+    "eyeLookInRight": 0.37428862,
+    "eyeLookOutLeft": 0.33638227,
+    "browOuterUpLeft": 0.32498685,
+    "eyeLookUpLeft": 0.30915889,
+    "eyeLookUpRight": 0.28797853,
+    "browOuterUpRight": 0.1930154,
+    "mouthPressLeft": 0.09653579,
+    "eyeBlinkLeft": 0.09547044,
+    "mouthShrugLower": 0.08630458,
+    "eyeBlinkRight": 0.0834798
+  }
+}

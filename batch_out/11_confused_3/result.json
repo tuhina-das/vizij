@@ -1,0 +1,39 @@
+{
+  "expression": "Confused",
+  "variant": 3,
+  "prompt": "Exaggerated unambiguously bewildered look, eyebrows uneven, lips twisted to one side",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.012483,
+    "smile": 0.000518,
+    "frown": 0.041906,
+    "surprise": 0.008506,
+    "fear": 0.006545,
+    "disgust": 0.034932,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.773486,
+    "right_brow_raise": 0.839479,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.00065,
+    "left_brow_outer_vertical": -0.532134,
+    "right_brow_inner_vertical": 0.003473,
+    "right_brow_outer_vertical": -0.193023,
+    "brow_inner_pull": 0.03625,
+    "jaw_open": 0.015623
+  },
+  "blendshapes": {
+    "browOuterUpLeft": 0.53526074,
+    "eyeSquintRight": 0.5050118,
+    "eyeSquintLeft": 0.47594649,
+    "eyeLookInRight": 0.24863788,
+    "eyeLookUpRight": 0.24473137,
+    "eyeLookUpLeft": 0.23966072,
+    "eyeLookOutLeft": 0.23311771,
+    "browOuterUpRight": 0.20027329,
+    "eyeBlinkLeft": 0.07490497,
+    "mouthShrugUpper": 0.0727236,
+    "mouthShrugLower": 0.06890054,
+    "eyeBlinkRight": 0.0606565
+  }
+}

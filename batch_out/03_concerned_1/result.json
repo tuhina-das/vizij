@@ -1,0 +1,39 @@
+{
+  "expression": "Concerned",
+  "variant": 1,
+  "prompt": "Exaggerated unambiguously concerned worried look, brows drawn together and raised in the middle",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.013651,
+    "smile": 0.000159,
+    "frown": 0.185541,
+    "surprise": 0.01282,
+    "fear": 0.005285,
+    "disgust": 0.003236,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.604188,
+    "right_brow_raise": 0.61242,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.172313,
+    "left_brow_outer_vertical": 0.151181,
+    "right_brow_inner_vertical": 0.178425,
+    "right_brow_outer_vertical": 0.163377,
+    "brow_inner_pull": 0.898852,
+    "jaw_open": 0.017324
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.57799482,
+    "eyeSquintRight": 0.56803298,
+    "eyeLookUpLeft": 0.38565984,
+    "eyeLookUpRight": 0.37631541,
+    "mouthFrownLeft": 0.19507472,
+    "browDownRight": 0.17977042,
+    "mouthFrownRight": 0.17600684,
+    "browDownLeft": 0.17365822,
+    "mouthShrugLower": 0.16776948,
+    "mouthRollLower": 0.1474314,
+    "eyeLookOutLeft": 0.1158647,
+    "mouthPressRight": 0.10635212
+  }
+}

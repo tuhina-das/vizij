@@ -1,0 +1,39 @@
+{
+  "expression": "Jealous",
+  "variant": 2,
+  "prompt": "Exaggerated unambiguously envious resentful face, tight scowl, eyes narrowed in suspicion",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.015051,
+    "smile": 0.003615,
+    "frown": 0.095425,
+    "surprise": 0.005364,
+    "fear": 0.003405,
+    "disgust": 0.001101,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.561533,
+    "right_brow_raise": 0.624248,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.305231,
+    "left_brow_outer_vertical": 0.29616,
+    "right_brow_inner_vertical": 0.445515,
+    "right_brow_outer_vertical": 0.442014,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.019006
+  },
+  "blendshapes": {
+    "eyeSquintRight": 0.60206902,
+    "eyeSquintLeft": 0.46476769,
+    "browDownRight": 0.44564155,
+    "browDownLeft": 0.30535716,
+    "eyeLookUpLeft": 0.21576466,
+    "eyeLookUpRight": 0.2099359,
+    "mouthPressLeft": 0.16686541,
+    "mouthShrugLower": 0.1549584,
+    "eyeLookOutLeft": 0.11351389,
+    "mouthPressRight": 0.11066431,
+    "eyeBlinkLeft": 0.10254644,
+    "mouthFrownRight": 0.09884802
+  }
+}

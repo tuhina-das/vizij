@@ -1,0 +1,39 @@
+{
+  "expression": "Frightened",
+  "variant": 1,
+  "prompt": "Exaggerated unambiguously frightened terrified face, eyes wide, brows raised and pulled together",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.036621,
+    "smile": 0.000604,
+    "frown": 0.151847,
+    "surprise": 0.013588,
+    "fear": 0.009452,
+    "disgust": 0.004329,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.781857,
+    "right_brow_raise": 0.754591,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.000625,
+    "left_brow_outer_vertical": -0.518446,
+    "right_brow_inner_vertical": -0.002331,
+    "right_brow_outer_vertical": -0.465692,
+    "brow_inner_pull": 0.01982,
+    "jaw_open": 0.047255
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.54872322,
+    "browOuterUpLeft": 0.52241004,
+    "browOuterUpRight": 0.4679502,
+    "eyeLookUpLeft": 0.4128612,
+    "eyeLookUpRight": 0.38909075,
+    "eyeSquintRight": 0.29862741,
+    "eyeLookOutLeft": 0.17708085,
+    "eyeLookInRight": 0.17677885,
+    "mouthFrownLeft": 0.1716809,
+    "mouthFrownRight": 0.13201322,
+    "mouthPressRight": 0.06193005,
+    "mouthShrugLower": 0.06142225
+  }
+}

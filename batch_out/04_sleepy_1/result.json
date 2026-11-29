@@ -1,0 +1,39 @@
+{
+  "expression": "Sleepy",
+  "variant": 1,
+  "prompt": "Exaggerated unambiguously sleepy drowsy face, heavy half-closed eyelids",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.004859,
+    "smile": 0.000725,
+    "frown": 0.142615,
+    "surprise": 0.007518,
+    "fear": 0.004445,
+    "disgust": 0.006633,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.679762,
+    "right_brow_raise": 0.658116,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.170077,
+    "left_brow_outer_vertical": 0.133148,
+    "right_brow_inner_vertical": 0.165349,
+    "right_brow_outer_vertical": 0.142991,
+    "brow_inner_pull": 0.854903,
+    "jaw_open": 0.006505
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.58401442,
+    "eyeSquintRight": 0.33728483,
+    "eyeLookUpLeft": 0.30247346,
+    "eyeLookUpRight": 0.26750478,
+    "mouthFrownLeft": 0.1721787,
+    "browDownLeft": 0.17098053,
+    "eyeLookOutLeft": 0.1697485,
+    "browDownRight": 0.16625243,
+    "eyeLookInRight": 0.15186976,
+    "mouthPressRight": 0.11663184,
+    "mouthFrownRight": 0.11305165,
+    "eyeBlinkLeft": 0.06933801
+  }
+}

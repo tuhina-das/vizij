@@ -1,0 +1,39 @@
+{
+  "expression": "Happy",
+  "variant": 1,
+  "prompt": "Exaggerated unambiguously wide happy grin",
+  "seed": 0,
+  "features": {
+    "mouth_open": 0.360926,
+    "smile": 0.987154,
+    "frown": 0.000807,
+    "surprise": 0.142813,
+    "fear": 0.003179,
+    "disgust": 0.001108,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.606609,
+    "right_brow_raise": 0.684634,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.228707,
+    "left_brow_outer_vertical": 0.207823,
+    "right_brow_inner_vertical": 0.316241,
+    "right_brow_outer_vertical": 0.306207,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.6537
+  },
+  "blendshapes": {
+    "mouthSmileLeft": 0.98851424,
+    "mouthSmileRight": 0.98579401,
+    "eyeSquintRight": 0.73470092,
+    "eyeSquintLeft": 0.70355821,
+    "mouthUpperUpRight": 0.62088037,
+    "mouthUpperUpLeft": 0.56962514,
+    "mouthStretchLeft": 0.52961326,
+    "eyeLookUpRight": 0.4512828,
+    "eyeLookUpLeft": 0.42510077,
+    "mouthStretchRight": 0.37742144,
+    "mouthPressRight": 0.36881322,
+    "browDownRight": 0.31667492
+  }
+}

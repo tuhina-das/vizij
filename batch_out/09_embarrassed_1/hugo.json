@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/young_woman_mortified_embarrassment_eyes_half_shut_and_averted_brows_raised_and_pinched_in_the_middle_lips_pressed_together_and_pulled_to_one_side_face_flushed_red_wincing.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.254698,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.157887,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.566686,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.567843,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.219228,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.219228,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.219228,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.219228,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.397988,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.274612,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.397988,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.226853,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.397988,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.302471,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.397988,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.198994,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

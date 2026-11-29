@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/exaggerated_unambiguously_concerned_worried_look_brows_drawn_together_and_raised_in_the_middle.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.021811,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": -0.135342,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.482248,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.482303,
+    "rig/quori_latest/mouth/smile": -0.057359,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.185541,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.185541,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.185541,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.185541,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.898852,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.620208,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.898852,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.512346,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.898852,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.683128,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.898852,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.449426,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}
