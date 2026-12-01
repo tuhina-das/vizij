@@ -1,0 +1,53 @@
+{
+  "expression": "Happy",
+  "variant": 2,
+  "prompt": "middle-aged man, huge beaming grin, lip corners pulled far up and back, teeth showing, deep smile lines, cheeks bunched under the eyes",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.055
+    },
+    {
+      "seed": 1,
+      "score": 1.134
+    },
+    {
+      "seed": 2,
+      "score": 1.074
+    }
+  ],
+  "features": {
+    "mouth_open": 0.628866,
+    "smile": 0.947936,
+    "frown": 0.001871,
+    "surprise": 0.08145,
+    "fear": 0.00194,
+    "disgust": 0.000502,
+    "left_eye_openness": 0.745451,
+    "right_eye_openness": 0.647758,
+    "left_brow_raise": 0.647087,
+    "right_brow_raise": 0.680504,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.299887,
+    "left_brow_outer_vertical": 0.293069,
+    "right_brow_inner_vertical": 0.304709,
+    "right_brow_outer_vertical": 0.294989,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthSmileLeft": 0.95364702,
+    "mouthSmileRight": 0.9422254,
+    "mouthLowerDownRight": 0.8158164,
+    "eyeSquintLeft": 0.73081708,
+    "eyeSquintRight": 0.7287972,
+    "mouthLowerDownLeft": 0.5938859,
+    "mouthUpperUpLeft": 0.5701592,
+    "mouthUpperUpRight": 0.55865359,
+    "mouthStretchLeft": 0.38974389,
+    "eyeLookOutLeft": 0.36816093,
+    "eyeBlinkLeft": 0.36253303,
+    "eyeLookInRight": 0.35222274
+  }
+}

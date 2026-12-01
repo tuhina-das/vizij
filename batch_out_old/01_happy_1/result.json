@@ -1,0 +1,53 @@
+{
+  "expression": "Happy",
+  "variant": 1,
+  "prompt": "young woman, extreme joyful laughter, mouth wide open showing teeth, cheeks pushed high, eyes crinkled into narrow happy crescents, eyebrows raised",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.221
+    },
+    {
+      "seed": 1,
+      "score": 1.209
+    },
+    {
+      "seed": 2,
+      "score": 1.136
+    }
+  ],
+  "features": {
+    "mouth_open": 1.0,
+    "smile": 0.946924,
+    "frown": 0.010189,
+    "surprise": 0.009112,
+    "fear": 0.00395,
+    "disgust": 0.02811,
+    "left_eye_openness": 0.679914,
+    "right_eye_openness": 0.597745,
+    "left_brow_raise": 0.680816,
+    "right_brow_raise": 0.785962,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.012361,
+    "left_brow_outer_vertical": -0.227804,
+    "right_brow_inner_vertical": 0.198954,
+    "right_brow_outer_vertical": 0.167277,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthUpperUpRight": 0.9646076,
+    "mouthSmileRight": 0.9572469,
+    "mouthSmileLeft": 0.93660182,
+    "mouthUpperUpLeft": 0.93215513,
+    "mouthLowerDownRight": 0.87263256,
+    "mouthLowerDownLeft": 0.78524679,
+    "mouthStretchLeft": 0.63509011,
+    "eyeSquintLeft": 0.58402824,
+    "eyeBlinkRight": 0.33601961,
+    "eyeSquintRight": 0.32570136,
+    "mouthFunnel": 0.30581805,
+    "eyeLookInRight": 0.27110806
+  }
+}

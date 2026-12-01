@@ -1,0 +1,53 @@
+{
+  "expression": "Sad",
+  "variant": 1,
+  "prompt": "young woman, deeply sad, inner ends of the eyebrows pulled sharply upward, mouth corners pulled strongly downward, lower lip pushed up and trembling, eyes glistening",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.581
+    },
+    {
+      "seed": 1,
+      "score": 0.095
+    },
+    {
+      "seed": 2,
+      "score": 0.34
+    }
+  ],
+  "features": {
+    "mouth_open": 0.063227,
+    "smile": 0.001066,
+    "frown": 0.124236,
+    "surprise": 0.015522,
+    "fear": 0.008745,
+    "disgust": 0.126657,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.540732,
+    "right_brow_raise": 0.568241,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.173462,
+    "left_brow_outer_vertical": 0.120711,
+    "right_brow_inner_vertical": 0.195735,
+    "right_brow_outer_vertical": 0.181416,
+    "brow_inner_pull": 0.99563,
+    "jaw_open": 0.076449
+  },
+  "blendshapes": {
+    "eyeLookOutLeft": 0.54471052,
+    "mouthShrugUpper": 0.37897635,
+    "eyeSquintRight": 0.34600422,
+    "eyeLookUpRight": 0.32573745,
+    "browDownRight": 0.19912606,
+    "eyeLookUpLeft": 0.19843422,
+    "browDownLeft": 0.17685254,
+    "eyeSquintLeft": 0.17628089,
+    "mouthFrownRight": 0.13812077,
+    "mouthShrugLower": 0.13614823,
+    "mouthPucker": 0.12665746,
+    "mouthFrownLeft": 0.11035074
+  }
+}

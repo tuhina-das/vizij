@@ -1,0 +1,56 @@
+{
+  "expression": "Sad",
+  "variant": 3,
+  "prompt": "one older woman alone, sorrowful pout, chin crumpled, lower lip pushed far out, downturned mouth, drooping eyelids, brows slanted up toward the center",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.072,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 0.35,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": -0.017,
+      "faces": null
+    }
+  ],
+  "features": {
+    "mouth_open": 0.049236,
+    "smile": 6.2e-05,
+    "frown": 0.447749,
+    "surprise": 0.147595,
+    "fear": 0.337167,
+    "disgust": 0.05915,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.975958,
+    "right_brow_raise": 0.950308,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.848546,
+    "left_brow_outer_vertical": -0.582856,
+    "right_brow_inner_vertical": -0.848834,
+    "right_brow_outer_vertical": -0.84892,
+    "brow_inner_pull": 0.00161,
+    "jaw_open": 0.063223
+  },
+  "blendshapes": {
+    "browOuterUpRight": 0.84895331,
+    "browInnerUp": 0.84886813,
+    "browOuterUpLeft": 0.5831778,
+    "mouthFrownLeft": 0.45323122,
+    "mouthFrownRight": 0.44226685,
+    "eyeLookUpRight": 0.40149736,
+    "eyeLookUpLeft": 0.34842703,
+    "eyeLookOutRight": 0.16489196,
+    "eyeLookInLeft": 0.16482921,
+    "eyeWideRight": 0.14759548,
+    "eyeSquintRight": 0.1408225,
+    "eyeSquintLeft": 0.10702686
+  }
+}

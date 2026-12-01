@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/young_woman_extremely_sleepy_eyelids_drooping_almost_fully_closed_brows_relaxed_and_low_slack_mouth_slightly_open_s2.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.015472,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": -0.00029,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.003045,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.003581,
+    "rig/quori_latest/mouth/smile": 0.000985,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.00176,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.00176,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.00176,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.00176,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.215404,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.148629,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.215404,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.12278,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.215404,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.163707,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.215404,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.107702,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

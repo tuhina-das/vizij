@@ -1,0 +1,53 @@
+{
+  "expression": "Surprise",
+  "variant": 3,
+  "prompt": "older woman, startled, jaw dropped open, wide round eyes, eyebrows lifted, lips forming a small O",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.88
+    },
+    {
+      "seed": 1,
+      "score": 0.917
+    },
+    {
+      "seed": 2,
+      "score": 0.88
+    }
+  ],
+  "features": {
+    "mouth_open": 0.003729,
+    "smile": 0.000993,
+    "frown": 0.005307,
+    "surprise": 0.009892,
+    "fear": 0.06831,
+    "disgust": 0.000716,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.858444,
+    "right_brow_raise": 0.885248,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.182952,
+    "left_brow_outer_vertical": -0.403566,
+    "right_brow_inner_vertical": -0.181215,
+    "right_brow_outer_vertical": -0.191296,
+    "brow_inner_pull": 0.021575,
+    "jaw_open": 0.004574
+  },
+  "blendshapes": {
+    "mouthPressRight": 0.42518845,
+    "browOuterUpLeft": 0.40614352,
+    "eyeSquintLeft": 0.26803458,
+    "browOuterUpRight": 0.19561069,
+    "eyeSquintRight": 0.19428116,
+    "mouthPressLeft": 0.19236568,
+    "mouthShrugLower": 0.1875145,
+    "browInnerUp": 0.18552962,
+    "eyeLookDownRight": 0.18224664,
+    "eyeLookDownLeft": 0.17645544,
+    "eyeLookOutLeft": 0.16016567,
+    "mouthRollLower": 0.12729982
+  }
+}

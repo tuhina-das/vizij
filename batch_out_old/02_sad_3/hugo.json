@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/older_woman_sorrowful_pout_chin_crumpled_lower_lip_pushed_far_out_downturned_mouth_drooping_eyelids_brows_slanted_up_toward_the_center.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.061596,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.020846,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.074794,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.07494,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.028927,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.028927,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.028927,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.028927,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.021026,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.014508,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.021026,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.011985,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.021026,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.01598,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.021026,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.010513,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

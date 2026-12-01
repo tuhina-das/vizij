@@ -114,7 +114,9 @@ SUBJECTS = ["young woman", "middle-aged man", "older woman"]
 
 
 def build_prompt(expression: str, k: int, desc: str) -> str:
-    return f"{SUBJECTS[(k - 1) % len(SUBJECTS)]}, {desc}"
+    # "one" + "alone" pushes SDXL away from the two-faces-pressed-together
+    # compositions that close-up expression prompts tend to produce.
+    return f"one {SUBJECTS[(k - 1) % len(SUBJECTS)]} alone, {desc}"
 
 
 # What each expression should look like in the pipeline's own features.
@@ -152,6 +154,39 @@ def score_features(expression: str, f: dict) -> float:
 
     want, avoid = PROFILES.get(expression, ({}, {}))
     return sum(w * val(k) for k, w in want.items()) - sum(w * val(k) for k, w in avoid.items())
+
+
+HERE = Path(__file__).resolve().parent
+
+# Counts faces with MediaPipe's face detector, run inside pipeline/.venv (where
+# mediapipe lives) so this script works from any python. Prints one integer.
+_FACE_COUNT_SCRIPT = (
+    "import sys, mediapipe as mp, numpy as np;"
+    "from PIL import Image;"
+    "img = np.array(Image.open(sys.argv[1]).convert('RGB'));"
+    "d = mp.solutions.face_detection.FaceDetection(model_selection=1, min_detection_confidence=0.4);"
+    "r = d.process(img);"
+    "print(len(r.detections or []))"
+)
+_face_check_warned = False
+
+
+def count_faces(image_path: Path) -> int | None:
+    """Number of faces in the image, or None if the check can't run."""
+    global _face_check_warned
+    py = HERE / ".venv" / "bin" / "python"
+    try:
+        out = subprocess.run(
+            [str(py), "-c", _FACE_COUNT_SCRIPT, str(image_path)],
+            capture_output=True, text=True, timeout=120, check=True,
+        ).stdout.strip().splitlines()
+        return int(out[-1])
+    except Exception as e:  # missing venv, old/new mediapipe without solutions, etc.
+        if not _face_check_warned:
+            print(f"      WARNING: face-count check unavailable ({type(e).__name__}); "
+                  "second faces will NOT be filtered out.")
+            _face_check_warned = True
+        return None
 
 
 _started: list[subprocess.Popen] = []
@@ -262,7 +297,16 @@ def best_of(args, expression: str, prompt: str):
             print(f"      try {t + 1}/{args.tries} (seed {seed})")
         result = run_job(args.api, prompt, seed, args.timeout)
         score = score_features(expression, result.get("features") or {})
-        tried.append({"seed": seed, "score": round(score, 3)})
+        faces = None
+        if not args.no_face_check:
+            tmp = args.out / "_face_check.png"
+            args.out.mkdir(parents=True, exist_ok=True)
+            download(asset_url(args.api, result["image"]), tmp)
+            faces = count_faces(tmp)
+            if faces is not None and faces != 1:
+                print(f"      seed {seed}: {faces} faces detected -> rejected")
+                score -= 1000  # only chosen if every try has the same problem
+        tried.append({"seed": seed, "score": round(score, 3), "faces": faces})
         if best is None or score > best[0]:
             best = (score, result)
     if args.tries > 1:
@@ -402,6 +446,7 @@ def main() -> None:
     p.add_argument("--out", type=Path, default=Path("batch_out"))
     p.add_argument("--robots", nargs="+", default=["hugo", "quori"])
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--no-face-check", action="store_true", help="don't reject images with more than one face")
     p.add_argument("--tries", type=int, default=3, help="seeds tried per prompt; the best match is kept (1 = off)")
     p.add_argument("--only", nargs="+", help="only these expressions")
     p.add_argument("--timeout", type=float, default=1800, help="seconds allowed per face")

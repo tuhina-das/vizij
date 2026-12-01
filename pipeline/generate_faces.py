@@ -15,12 +15,13 @@ from pathlib import Path
 # The expression comes FIRST: SDXL's text encoders weight early tokens most, and
 # each encoder reads only 77 tokens, so anything past that is silently cut off.
 PROMPT_TEMPLATE = (
-    "{expression}, {intensity}close-up front-facing portrait photograph of a person, "
+    "{expression}, {intensity}close-up front-facing portrait photograph of one single person, "
     "realistic eyes and lips, natural skin texture, head upright, "
     "entire face and eyebrows visible, even lighting, plain gray background"
 )
 
 NEGATIVE_BASE = (
+    "two faces, multiple people, second face, duplicate face, merged faces, collage, split image, "
     "cartoon, illustration, profile view, side view, hands, cropped face, tilted head, "
     "airbrushed skin, smooth plastic skin, heavy makeup, beauty retouching"
 )

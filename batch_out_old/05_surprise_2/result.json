@@ -1,0 +1,53 @@
+{
+  "expression": "Surprise",
+  "variant": 2,
+  "prompt": "middle-aged man, astonished gasp, mouth wide open, eyebrows arched high, eyes bulging wide, deep forehead lines",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.839
+    },
+    {
+      "seed": 1,
+      "score": 1.382
+    },
+    {
+      "seed": 2,
+      "score": 0.539
+    }
+  ],
+  "features": {
+    "mouth_open": 0.533794,
+    "smile": 0.018976,
+    "frown": 0.001353,
+    "surprise": 0.156231,
+    "fear": 0.011455,
+    "disgust": 0.000225,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.794688,
+    "right_brow_raise": 0.814929,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.005263,
+    "left_brow_outer_vertical": -0.273862,
+    "right_brow_inner_vertical": -0.005065,
+    "right_brow_outer_vertical": -0.305347,
+    "brow_inner_pull": 0.020519,
+    "jaw_open": 0.646156
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.53499866,
+    "browOuterUpRight": 0.30945104,
+    "browOuterUpLeft": 0.27776808,
+    "eyeLookUpLeft": 0.16668569,
+    "jawOpen": 0.1562306,
+    "mouthPressLeft": 0.12393969,
+    "eyeLookUpRight": 0.12265786,
+    "eyeSquintRight": 0.10378452,
+    "eyeLookOutLeft": 0.09593071,
+    "mouthLowerDownRight": 0.07924933,
+    "eyeLookInRight": 0.07529115,
+    "eyeLookDownRight": 0.06470279
+  }
+}

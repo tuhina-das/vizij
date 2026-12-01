@@ -1,39 +1,56 @@
 {
   "expression": "Frightened",
   "variant": 1,
-  "prompt": "Exaggerated unambiguously frightened terrified face, eyes wide, brows raised and pulled together",
-  "seed": 0,
+  "prompt": "one young woman alone, terrified, eyes stretched wide open with white showing all around the iris, eyebrows raised and pulled together, mouth open with the lips stretched back",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.83,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 0.877,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 0.748,
+      "faces": null
+    }
+  ],
   "features": {
-    "mouth_open": 0.036621,
-    "smile": 0.000604,
-    "frown": 0.151847,
-    "surprise": 0.013588,
-    "fear": 0.009452,
-    "disgust": 0.004329,
+    "mouth_open": 0.342701,
+    "smile": 3e-06,
+    "frown": 0.004381,
+    "surprise": 0.169142,
+    "fear": 0.09949,
+    "disgust": 0.682609,
     "left_eye_openness": 1.0,
     "right_eye_openness": 1.0,
-    "left_brow_raise": 0.781857,
-    "right_brow_raise": 0.754591,
+    "left_brow_raise": 0.764029,
+    "right_brow_raise": 0.740094,
     "brow_furrow": 0.0,
-    "left_brow_inner_vertical": -0.000625,
-    "left_brow_outer_vertical": -0.518446,
-    "right_brow_inner_vertical": -0.002331,
-    "right_brow_outer_vertical": -0.465692,
-    "brow_inner_pull": 0.01982,
-    "jaw_open": 0.047255
+    "left_brow_inner_vertical": -0.063659,
+    "left_brow_outer_vertical": -0.341043,
+    "right_brow_inner_vertical": -0.067236,
+    "right_brow_outer_vertical": -0.217093,
+    "brow_inner_pull": 0.042276,
+    "jaw_open": 0.378502
   },
   "blendshapes": {
-    "eyeSquintLeft": 0.54872322,
-    "browOuterUpLeft": 0.52241004,
-    "browOuterUpRight": 0.4679502,
-    "eyeLookUpLeft": 0.4128612,
-    "eyeLookUpRight": 0.38909075,
-    "eyeSquintRight": 0.29862741,
-    "eyeLookOutLeft": 0.17708085,
-    "eyeLookInRight": 0.17677885,
-    "mouthFrownLeft": 0.1716809,
-    "mouthFrownRight": 0.13201322,
-    "mouthPressRight": 0.06193005,
-    "mouthShrugLower": 0.06142225
+    "mouthPucker": 0.6826086,
+    "browOuterUpLeft": 0.3494983,
+    "browOuterUpRight": 0.22197142,
+    "eyeWideRight": 0.16914198,
+    "eyeLookUpRight": 0.15724209,
+    "mouthShrugUpper": 0.15602358,
+    "eyeLookUpLeft": 0.13237202,
+    "eyeLookOutLeft": 0.10568259,
+    "eyeLookInRight": 0.08656744,
+    "browInnerUp": 0.07211407,
+    "jawOpen": 0.07021701,
+    "eyeWideLeft": 0.05721334
   }
 }

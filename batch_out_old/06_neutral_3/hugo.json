@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/older_woman_passive_expressionless_face_mouth_closed_eyelids_relaxed_symmetrical_features_s2.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.018141,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": 0.004881,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": 0.006057,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": 0.003041,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.000984,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.000984,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.000984,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.000984,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.023053,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.015907,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.023053,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.01314,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.023053,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.01752,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.023053,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.011527,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

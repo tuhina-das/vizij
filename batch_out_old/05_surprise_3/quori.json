@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/older_woman_startled_jaw_dropped_open_wide_round_eyes_eyebrows_lifted_lips_forming_a_small_o_s1.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.008036,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": -0.003229,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.012805,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.013153,
+    "rig/quori_latest/mouth/smile": -0.000652,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.005307,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.005307,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.005307,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.005307,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.021575,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.014887,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.021575,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.012298,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.021575,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.016397,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.021575,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.010788,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

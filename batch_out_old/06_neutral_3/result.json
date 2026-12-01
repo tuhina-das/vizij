@@ -1,0 +1,52 @@
+{
+  "expression": "Neutral",
+  "variant": 3,
+  "prompt": "older woman, passive expressionless face, mouth closed, eyelids relaxed, symmetrical features",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.404
+    },
+    {
+      "seed": 1,
+      "score": -1.897
+    },
+    {
+      "seed": 2,
+      "score": -0.095
+    }
+  ],
+  "features": {
+    "mouth_open": 0.009019,
+    "smile": 0.008615,
+    "frown": 0.000984,
+    "surprise": 0.020151,
+    "fear": 0.030261,
+    "disgust": 0.002504,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.781355,
+    "right_brow_raise": 0.791773,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.051621,
+    "left_brow_outer_vertical": -0.354141,
+    "right_brow_inner_vertical": -0.051247,
+    "right_brow_outer_vertical": -0.208801,
+    "brow_inner_pull": 0.023053,
+    "jaw_open": 0.011088
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.49953818,
+    "browOuterUpLeft": 0.35837817,
+    "eyeLookUpLeft": 0.31282371,
+    "eyeLookUpRight": 0.3049182,
+    "eyeSquintRight": 0.24426688,
+    "browOuterUpRight": 0.2134113,
+    "eyeLookInRight": 0.19409494,
+    "eyeLookOutLeft": 0.19079629,
+    "mouthPressLeft": 0.16912641,
+    "mouthPressRight": 0.08970957,
+    "browInnerUp": 0.05585773
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "expression": "Sleepy",
+  "variant": 3,
+  "prompt": "older woman, exhausted and drowsy, heavy half-closed eyelids, tired eyes, mouth slightly parted, face slack and relaxed",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.479
+    },
+    {
+      "seed": 1,
+      "score": -0.493
+    },
+    {
+      "seed": 2,
+      "score": -0.488
+    }
+  ],
+  "features": {
+    "mouth_open": 0.039191,
+    "smile": 0.000354,
+    "frown": 0.043853,
+    "surprise": 0.040318,
+    "fear": 0.056666,
+    "disgust": 0.001834,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.753902,
+    "right_brow_raise": 1.0,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.101272,
+    "left_brow_outer_vertical": -0.675074,
+    "right_brow_inner_vertical": -0.094405,
+    "right_brow_outer_vertical": -0.492018,
+    "brow_inner_pull": 0.036982,
+    "jaw_open": 0.052601
+  },
+  "blendshapes": {
+    "browOuterUpLeft": 0.67560339,
+    "browOuterUpRight": 0.49941468,
+    "mouthPressLeft": 0.47584656,
+    "eyeLookOutLeft": 0.32332805,
+    "mouthPressRight": 0.15639439,
+    "eyeLookInRight": 0.1532333,
+    "mouthRollLower": 0.1482337,
+    "eyeLookUpRight": 0.13182622,
+    "eyeSquintLeft": 0.13169689,
+    "eyeLookUpLeft": 0.10578256,
+    "browInnerUp": 0.10180143,
+    "eyeSquintRight": 0.09651931
+  }
+}

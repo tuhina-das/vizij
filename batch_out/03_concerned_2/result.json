@@ -1,39 +1,56 @@
 {
   "expression": "Concerned",
   "variant": 2,
-  "prompt": "Exaggerated unambiguously anxious face, furrowed forehead, lips pressed tight",
-  "seed": 0,
+  "prompt": "one middle-aged man alone, anxious concern, brows pinched upward in the middle, tense furrowed forehead, mouth slightly open",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.091,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 1.176,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 1.151,
+      "faces": null
+    }
+  ],
   "features": {
-    "mouth_open": 0.006916,
-    "smile": 7.2e-05,
-    "frown": 0.157901,
-    "surprise": 0.012631,
-    "fear": 0.005738,
-    "disgust": 0.023677,
+    "mouth_open": 0.026483,
+    "smile": 0.000767,
+    "frown": 0.090307,
+    "surprise": 0.011796,
+    "fear": 0.008162,
+    "disgust": 0.004646,
     "left_eye_openness": 1.0,
     "right_eye_openness": 1.0,
-    "left_brow_raise": 0.570181,
-    "right_brow_raise": 0.5789,
+    "left_brow_raise": 0.747949,
+    "right_brow_raise": 0.634063,
     "brow_furrow": 0.0,
-    "left_brow_inner_vertical": 0.378031,
-    "left_brow_outer_vertical": 0.376499,
-    "right_brow_inner_vertical": 0.415016,
-    "right_brow_outer_vertical": 0.413337,
+    "left_brow_inner_vertical": 0.290902,
+    "left_brow_outer_vertical": 0.278981,
+    "right_brow_inner_vertical": 0.196802,
+    "right_brow_outer_vertical": 0.181294,
     "brow_inner_pull": 1.0,
-    "jaw_open": 0.008806
+    "jaw_open": 0.032499
   },
   "blendshapes": {
-    "eyeSquintLeft": 0.60278225,
-    "eyeSquintRight": 0.55945593,
-    "browDownRight": 0.41676807,
-    "browDownLeft": 0.37978336,
-    "eyeLookUpLeft": 0.35185289,
-    "eyeLookUpRight": 0.33972916,
-    "eyeLookOutLeft": 0.24823588,
-    "mouthFrownLeft": 0.16494744,
-    "mouthFrownRight": 0.15085407,
-    "mouthShrugLower": 0.12170777,
-    "mouthRollLower": 0.10352413,
-    "eyeLookOutRight": 0.07725174
+    "eyeLookUpRight": 0.39691067,
+    "eyeLookUpLeft": 0.39228606,
+    "eyeLookOutLeft": 0.35946283,
+    "eyeSquintRight": 0.32527262,
+    "browDownLeft": 0.29704148,
+    "eyeSquintLeft": 0.27372029,
+    "mouthPressLeft": 0.2214354,
+    "browDownRight": 0.20294192,
+    "eyeLookInRight": 0.20193975,
+    "mouthFrownRight": 0.09902473,
+    "eyeBlinkLeft": 0.08788628,
+    "mouthFrownLeft": 0.08158894
   }
 }

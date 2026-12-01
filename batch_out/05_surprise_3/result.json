@@ -1,39 +1,56 @@
 {
   "expression": "Surprise",
   "variant": 3,
-  "prompt": "Exaggerated unambiguously startled gasping expression, mouth open in an O, wide eyes",
-  "seed": 0,
+  "prompt": "one older woman alone, startled, jaw dropped open, wide round eyes, eyebrows lifted, lips forming a small O",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.961,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 1.151,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 1.06,
+      "faces": null
+    }
+  ],
   "features": {
-    "mouth_open": 0.548095,
-    "smile": 0.00046,
-    "frown": 0.178268,
-    "surprise": 0.260499,
-    "fear": 0.015128,
-    "disgust": 0.010317,
+    "mouth_open": 0.00615,
+    "smile": 1.1e-05,
+    "frown": 0.010571,
+    "surprise": 0.192707,
+    "fear": 0.225122,
+    "disgust": 0.043874,
     "left_eye_openness": 1.0,
     "right_eye_openness": 1.0,
-    "left_brow_raise": 0.567924,
-    "right_brow_raise": 0.618101,
+    "left_brow_raise": 0.955149,
+    "right_brow_raise": 0.943124,
     "brow_furrow": 0.0,
-    "left_brow_inner_vertical": 0.062358,
-    "left_brow_outer_vertical": -0.032031,
-    "right_brow_inner_vertical": 0.179609,
-    "right_brow_outer_vertical": 0.156831,
-    "brow_inner_pull": 0.898527,
-    "jaw_open": 0.684469
+    "left_brow_inner_vertical": -0.426719,
+    "left_brow_outer_vertical": -0.713394,
+    "right_brow_inner_vertical": -0.426921,
+    "right_brow_outer_vertical": -0.757949,
+    "brow_inner_pull": 0.001727,
+    "jaw_open": 0.007116
   },
   "blendshapes": {
-    "eyeLookUpLeft": 0.42932123,
-    "eyeSquintLeft": 0.41679537,
-    "eyeLookOutLeft": 0.39033398,
-    "eyeLookUpRight": 0.3781186,
-    "eyeSquintRight": 0.32303315,
-    "jawOpen": 0.26049942,
-    "mouthFrownLeft": 0.20441984,
-    "browDownRight": 0.17970531,
-    "mouthShrugUpper": 0.16718796,
-    "mouthFrownRight": 0.15211676,
-    "mouthUpperUpRight": 0.10455902,
-    "browOuterUpLeft": 0.09448574
+    "browOuterUpRight": 0.758093,
+    "browOuterUpLeft": 0.71373969,
+    "browInnerUp": 0.42706439,
+    "mouthShrugLower": 0.32142624,
+    "mouthRollLower": 0.238739,
+    "eyeLookInRight": 0.20301673,
+    "eyeLookDownLeft": 0.19384326,
+    "eyeWideRight": 0.19270658,
+    "eyeLookDownRight": 0.19199513,
+    "eyeLookOutLeft": 0.18776922,
+    "mouthRollUpper": 0.07188878,
+    "eyeWideLeft": 0.05559414
   }
 }

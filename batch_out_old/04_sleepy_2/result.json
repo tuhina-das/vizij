@@ -1,0 +1,53 @@
+{
+  "expression": "Sleepy",
+  "variant": 2,
+  "prompt": "middle-aged man, huge yawn, mouth stretched wide open, eyes squeezed shut, nose scrunched, cheeks pushed up",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -1.159
+    },
+    {
+      "seed": 1,
+      "score": -1.726
+    },
+    {
+      "seed": 2,
+      "score": -0.654
+    }
+  ],
+  "features": {
+    "mouth_open": 1.0,
+    "smile": 0.624196,
+    "frown": 0.057077,
+    "surprise": 0.271225,
+    "fear": 0.005432,
+    "disgust": 0.023466,
+    "left_eye_openness": 0.568934,
+    "right_eye_openness": 0.723122,
+    "left_brow_raise": 0.607142,
+    "right_brow_raise": 0.552148,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.732981,
+    "left_brow_outer_vertical": 0.713558,
+    "right_brow_inner_vertical": 0.498588,
+    "right_brow_outer_vertical": 0.477411,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthUpperUpLeft": 0.79545277,
+    "mouthUpperUpRight": 0.75728208,
+    "browDownLeft": 0.73340714,
+    "mouthSmileRight": 0.67190361,
+    "mouthLowerDownRight": 0.62912863,
+    "eyeLookDownLeft": 0.58866835,
+    "mouthSmileLeft": 0.57648826,
+    "eyeLookDownRight": 0.57296026,
+    "browDownRight": 0.4990145,
+    "mouthLowerDownLeft": 0.4609713,
+    "eyeSquintLeft": 0.33313262,
+    "eyeBlinkLeft": 0.31877965
+  }
+}

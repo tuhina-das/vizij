@@ -1,39 +1,56 @@
 {
   "expression": "Jealous",
   "variant": 3,
-  "prompt": "Exaggerated unambiguously bitter jealous sneer, sulking mouth, side-eye look",
-  "seed": 0,
+  "prompt": "one older woman alone, sulking jealousy, one lip corner raised in a sneer, eyebrows tense and lowered, glaring sideways",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.038,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 0.103,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 0.01,
+      "faces": null
+    }
+  ],
   "features": {
-    "mouth_open": 0.016403,
-    "smile": 0.001195,
-    "frown": 0.043747,
-    "surprise": 0.007318,
-    "fear": 0.004307,
-    "disgust": 0.014678,
+    "mouth_open": 0.014699,
+    "smile": 2e-06,
+    "frown": 0.021466,
+    "surprise": 0.081172,
+    "fear": 0.063701,
+    "disgust": 0.174791,
     "left_eye_openness": 1.0,
     "right_eye_openness": 1.0,
-    "left_brow_raise": 0.587599,
-    "right_brow_raise": 0.653701,
+    "left_brow_raise": 0.806706,
+    "right_brow_raise": 0.799607,
     "brow_furrow": 0.0,
-    "left_brow_inner_vertical": 0.276583,
-    "left_brow_outer_vertical": 0.252792,
-    "right_brow_inner_vertical": 0.399194,
-    "right_brow_outer_vertical": 0.392929,
-    "brow_inner_pull": 1.0,
-    "jaw_open": 0.021002
+    "left_brow_inner_vertical": -0.070557,
+    "left_brow_outer_vertical": -0.14007,
+    "right_brow_inner_vertical": -0.08472,
+    "right_brow_outer_vertical": -0.225242,
+    "brow_inner_pull": 0.138639,
+    "jaw_open": 0.016509
   },
   "blendshapes": {
-    "eyeSquintRight": 0.48980328,
-    "eyeSquintLeft": 0.46778634,
-    "browDownRight": 0.39932048,
-    "eyeLookOutLeft": 0.30526659,
-    "browDownLeft": 0.27670935,
-    "eyeLookUpLeft": 0.17771655,
-    "eyeLookUpRight": 0.1586982,
-    "eyeLookOutRight": 0.09168548,
-    "eyeBlinkLeft": 0.07684135,
-    "mouthShrugLower": 0.06653188,
-    "eyeLookInRight": 0.05543289,
-    "eyeBlinkRight": 0.05367271
+    "eyeLookOutLeft": 0.34722486,
+    "eyeLookUpRight": 0.32794139,
+    "eyeLookInRight": 0.32664239,
+    "mouthRollLower": 0.28457421,
+    "eyeLookUpLeft": 0.28127486,
+    "browOuterUpRight": 0.23880655,
+    "mouthPucker": 0.17479111,
+    "browOuterUpLeft": 0.16779777,
+    "eyeSquintLeft": 0.15989704,
+    "eyeSquintRight": 0.12373501,
+    "browInnerUp": 0.09828441,
+    "mouthRollUpper": 0.09773888
   }
 }

@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/young_woman_visibly_worried_eyebrows_raised_and_drawn_together_with_a_deeply_wrinkled_forehead_eyes_wide_lips_pressed_together_with_the_corners_slightly_down.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.093891,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.095644,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.414472,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.434119,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.181003,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.181003,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.181003,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.181003,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.69,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.57,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.76,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 1.0,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.5,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

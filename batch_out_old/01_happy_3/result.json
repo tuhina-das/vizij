@@ -1,0 +1,53 @@
+{
+  "expression": "Happy",
+  "variant": 3,
+  "prompt": "older woman, ecstatic delight, wide open-mouth smile, eyebrows lifted high, eyes bright and wide",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.931
+    },
+    {
+      "seed": 1,
+      "score": 1.124
+    },
+    {
+      "seed": 2,
+      "score": 1.119
+    }
+  ],
+  "features": {
+    "mouth_open": 0.724448,
+    "smile": 0.910739,
+    "frown": 0.0018,
+    "surprise": 0.413943,
+    "fear": 0.003304,
+    "disgust": 0.001107,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 0.858208,
+    "left_brow_raise": 0.827498,
+    "right_brow_raise": 0.839994,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.026788,
+    "left_brow_outer_vertical": -0.099429,
+    "right_brow_inner_vertical": 0.014787,
+    "right_brow_outer_vertical": -0.230308,
+    "brow_inner_pull": 0.142304,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthSmileLeft": 0.92103678,
+    "mouthSmileRight": 0.90044218,
+    "eyeSquintLeft": 0.78784502,
+    "eyeSquintRight": 0.6577363,
+    "jawOpen": 0.41394305,
+    "eyeLookOutLeft": 0.38501075,
+    "mouthUpperUpLeft": 0.37995231,
+    "eyeLookInRight": 0.37738013,
+    "mouthStretchLeft": 0.37412345,
+    "mouthUpperUpRight": 0.30337167,
+    "browOuterUpRight": 0.24676837,
+    "eyeLookUpRight": 0.228788
+  }
+}

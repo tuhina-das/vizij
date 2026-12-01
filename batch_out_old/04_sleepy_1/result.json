@@ -1,0 +1,53 @@
+{
+  "expression": "Sleepy",
+  "variant": 1,
+  "prompt": "young woman, extremely sleepy, eyelids drooping almost fully closed, brows relaxed and low, slack mouth slightly open",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.509
+    },
+    {
+      "seed": 1,
+      "score": -0.422
+    },
+    {
+      "seed": 2,
+      "score": -0.355
+    }
+  ],
+  "features": {
+    "mouth_open": 0.011018,
+    "smile": 0.001531,
+    "frown": 0.00176,
+    "surprise": 0.006175,
+    "fear": 0.003488,
+    "disgust": 0.006136,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.678276,
+    "right_brow_raise": 0.710998,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.032669,
+    "left_brow_outer_vertical": -0.151712,
+    "right_brow_inner_vertical": 0.042662,
+    "right_brow_outer_vertical": -0.047975,
+    "brow_inner_pull": 0.215404,
+    "jaw_open": 0.013311
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.60492563,
+    "eyeSquintRight": 0.53956437,
+    "eyeLookUpLeft": 0.51336074,
+    "eyeLookUpRight": 0.48775652,
+    "browOuterUpLeft": 0.18479988,
+    "eyeLookOutRight": 0.12637261,
+    "mouthPressRight": 0.10330454,
+    "eyeLookInLeft": 0.09372806,
+    "browOuterUpRight": 0.09105582,
+    "mouthPressLeft": 0.0857239,
+    "eyeBlinkLeft": 0.07994315,
+    "eyeBlinkRight": 0.06147114
+  }
+}

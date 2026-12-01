@@ -1,0 +1,53 @@
+{
+  "expression": "Neutral",
+  "variant": 1,
+  "prompt": "young woman, mouth gently closed, eyes open looking straight ahead, eyebrows level, no expression",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.876
+    },
+    {
+      "seed": 1,
+      "score": -0.704
+    },
+    {
+      "seed": 2,
+      "score": -0.109
+    }
+  ],
+  "features": {
+    "mouth_open": 0.0124,
+    "smile": 0.003493,
+    "frown": 0.010666,
+    "surprise": 0.004319,
+    "fear": 0.003223,
+    "disgust": 0.022349,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.80838,
+    "right_brow_raise": 0.782185,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.008753,
+    "left_brow_outer_vertical": -0.32431,
+    "right_brow_inner_vertical": 0.004347,
+    "right_brow_outer_vertical": -0.213584,
+    "brow_inner_pull": 0.052548,
+    "jaw_open": 0.014952
+  },
+  "blendshapes": {
+    "eyeSquintLeft": 0.50586718,
+    "eyeLookUpLeft": 0.50492382,
+    "eyeLookUpRight": 0.48978195,
+    "eyeSquintRight": 0.46713373,
+    "browOuterUpLeft": 0.33482003,
+    "browOuterUpRight": 0.21968798,
+    "eyeBlinkLeft": 0.113617,
+    "eyeBlinkRight": 0.09255455,
+    "eyeLookOutRight": 0.06975924,
+    "eyeLookInLeft": 0.05999356,
+    "eyeLookInRight": 0.05581409,
+    "eyeLookOutLeft": 0.0513485
+  }
+}

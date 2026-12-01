@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/young_woman_extremely_sleepy_eyelids_drooping_almost_fully_closed_brows_relaxed_and_low_slack_mouth_slightly_open_s2.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.015472,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.00029,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.003045,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.003581,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.00176,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.00176,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.00176,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.00176,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.215404,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.148629,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.215404,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.12278,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.215404,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.163707,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.215404,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.107702,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

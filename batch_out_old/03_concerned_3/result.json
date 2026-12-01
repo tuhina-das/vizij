@@ -1,0 +1,53 @@
+{
+  "expression": "Concerned",
+  "variant": 3,
+  "prompt": "older woman, fretful worry, one brow higher than the other, creased forehead, lips pursed to one side, intense worried eyes",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.509
+    },
+    {
+      "seed": 1,
+      "score": 0.405
+    },
+    {
+      "seed": 2,
+      "score": 0.398
+    }
+  ],
+  "features": {
+    "mouth_open": 0.117975,
+    "smile": 0.002574,
+    "frown": 0.219791,
+    "surprise": 0.036047,
+    "fear": 0.07924,
+    "disgust": 0.000989,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.650863,
+    "right_brow_raise": 0.762202,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.197826,
+    "left_brow_outer_vertical": -0.662417,
+    "right_brow_inner_vertical": -0.171275,
+    "right_brow_outer_vertical": -0.018713,
+    "brow_inner_pull": 0.135479,
+    "jaw_open": 0.158119
+  },
+  "blendshapes": {
+    "browOuterUpLeft": 0.66296268,
+    "mouthPressRight": 0.40943614,
+    "eyeLookOutLeft": 0.34601119,
+    "eyeLookUpLeft": 0.32606736,
+    "eyeLookInRight": 0.3213717,
+    "eyeLookUpRight": 0.29164106,
+    "jawLeft": 0.25586778,
+    "eyeSquintLeft": 0.24747656,
+    "mouthFrownLeft": 0.24155043,
+    "browInnerUp": 0.19837107,
+    "mouthFrownRight": 0.19803239,
+    "eyeSquintRight": 0.1923914
+  }
+}

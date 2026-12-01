@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/young_woman_mouth_gently_closed_eyes_open_looking_straight_ahead_eyebrows_level_no_expression_s2.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.016464,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.005516,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.024239,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.025461,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.010666,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.010666,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.010666,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.010666,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.052548,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.036258,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.052548,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.029952,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.052548,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.039936,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.052548,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.026274,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "expression": "Frightened",
+  "variant": 2,
+  "prompt": "one middle-aged man alone, screaming in fear, mouth stretched wide open, wide panicked eyes, brows high and pinched together, tense neck",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.899,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 1.148,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 0.913,
+      "faces": null
+    }
+  ],
+  "features": {
+    "mouth_open": 1.0,
+    "smile": 0.027144,
+    "frown": 0.010872,
+    "surprise": 0.472193,
+    "fear": 0.189746,
+    "disgust": 0.001382,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.835417,
+    "right_brow_raise": 0.82646,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.366272,
+    "left_brow_outer_vertical": -0.432355,
+    "right_brow_inner_vertical": -0.367084,
+    "right_brow_outer_vertical": -0.683139,
+    "brow_inner_pull": 0.006337,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthLowerDownRight": 0.81818074,
+    "mouthLowerDownLeft": 0.81550032,
+    "browOuterUpRight": 0.68359429,
+    "jawOpen": 0.47219288,
+    "browOuterUpLeft": 0.43362254,
+    "browInnerUp": 0.3675397,
+    "eyeLookUpLeft": 0.29898962,
+    "eyeLookUpRight": 0.26370463,
+    "eyeSquintLeft": 0.18045166,
+    "mouthDimpleLeft": 0.15747486,
+    "eyeLookOutRight": 0.14445642,
+    "eyeWideRight": 0.14332084
+  }
+}

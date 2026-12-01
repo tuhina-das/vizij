@@ -1,0 +1,56 @@
+{
+  "expression": "Angry",
+  "variant": 2,
+  "prompt": "one middle-aged man alone, enraged snarl, upper lip raised baring clenched teeth, brows slammed down, deep lines beside the nose, intense glare",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.274,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": -0.264,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 0.339,
+      "faces": null
+    }
+  ],
+  "features": {
+    "mouth_open": 0.017778,
+    "smile": 2.6e-05,
+    "frown": 0.00266,
+    "surprise": 0.028817,
+    "fear": 0.00212,
+    "disgust": 0.007557,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.624463,
+    "right_brow_raise": 0.671779,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.168044,
+    "left_brow_outer_vertical": 0.137131,
+    "right_brow_inner_vertical": 0.422617,
+    "right_brow_outer_vertical": 0.417895,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.020409
+  },
+  "blendshapes": {
+    "mouthShrugLower": 0.63680136,
+    "mouthRollLower": 0.59754074,
+    "eyeSquintLeft": 0.46333596,
+    "eyeSquintRight": 0.44653383,
+    "browDownRight": 0.42264923,
+    "mouthRollUpper": 0.35419962,
+    "eyeLookUpRight": 0.21027073,
+    "eyeLookUpLeft": 0.20281275,
+    "eyeLookOutLeft": 0.18926162,
+    "eyeBlinkLeft": 0.18691844,
+    "browDownLeft": 0.16807692,
+    "eyeLookInRight": 0.16286492
+  }
+}

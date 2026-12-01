@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/older_woman_passive_expressionless_face_mouth_closed_eyelids_relaxed_symmetrical_features_s2.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 0.018141,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": 0.004881,
+    "rig/quori_latest/propsrig/mouth/sideud/value": 0.006057,
+    "rig/quori_latest/propsrig/mouth/translation/y": 0.003041,
+    "rig/quori_latest/mouth/smile": 0.00831,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.000984,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.000984,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.000984,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.000984,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.023053,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.015907,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.023053,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.01314,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.023053,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.01752,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.023053,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.011527,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

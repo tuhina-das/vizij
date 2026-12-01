@@ -1,0 +1,53 @@
+{
+  "expression": "Concerned",
+  "variant": 1,
+  "prompt": "young woman, visibly worried, eyebrows raised and drawn together with a deeply wrinkled forehead, eyes wide, lips pressed together with the corners slightly down",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.089
+    },
+    {
+      "seed": 1,
+      "score": 0.559
+    },
+    {
+      "seed": 2,
+      "score": 0.416
+    }
+  ],
+  "features": {
+    "mouth_open": 0.056415,
+    "smile": 0.056136,
+    "frown": 0.181003,
+    "surprise": 0.012301,
+    "fear": 0.008321,
+    "disgust": 0.018196,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.582223,
+    "right_brow_raise": 0.661819,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.140344,
+    "left_brow_outer_vertical": 0.08091,
+    "right_brow_inner_vertical": 0.209789,
+    "right_brow_outer_vertical": 0.172293,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.089586
+  },
+  "blendshapes": {
+    "mouthStretchLeft": 0.59573251,
+    "mouthStretchRight": 0.51849973,
+    "eyeSquintRight": 0.40774029,
+    "eyeLookOutRight": 0.32525077,
+    "eyeSquintLeft": 0.29874679,
+    "mouthFrownLeft": 0.21788797,
+    "browDownRight": 0.21067323,
+    "eyeLookInLeft": 0.15120248,
+    "mouthFrownRight": 0.14411783,
+    "browDownLeft": 0.14122806,
+    "eyeLookDownLeft": 0.11007711,
+    "mouthShrugUpper": 0.10588931
+  }
+}

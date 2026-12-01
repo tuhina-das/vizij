@@ -2,16 +2,16 @@
   "robot": "hugo",
   "schema_version": 2,
   "mapping_status": "provisional-derived-from-quori",
-  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/exaggerated_unambiguously_joyful_laughing_face_eyes_crinkled_mouth_wide_open.features.json",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/one_middle_aged_man_alone_huge_beaming_grin_lip_corners_pulled_far_up_and_back_teeth_showing_deep_smile_lines_cheeks_bunched_under_the_eyes_s1.features.json",
   "controls": {
-    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.968336,
-    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": 0.636209,
-    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": 0.977838,
-    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": 0.635012,
-    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.00064,
-    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.00064,
-    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.00064,
-    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.00064,
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.759944,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": 0.636158,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": 0.977622,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": 0.634787,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.000733,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.000733,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.000733,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.000733,
     "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 1.0,
     "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.69,
     "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 1.0,
@@ -20,7 +20,7 @@
     "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.76,
     "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 1.0,
     "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.5,
-    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
-    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.113136
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.390136,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.305628
   }
 }

@@ -1,0 +1,56 @@
+{
+  "expression": "Angry",
+  "variant": 3,
+  "prompt": "one older woman alone, screaming with rage, mouth wide open, brows lowered and furrowed, eyes narrowed and glaring",
+  "seed": 0,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": -0.901,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": -1.093,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": -0.909,
+      "faces": null
+    }
+  ],
+  "features": {
+    "mouth_open": 0.816361,
+    "smile": 5.9e-05,
+    "frown": 0.259193,
+    "surprise": 0.529303,
+    "fear": 0.29693,
+    "disgust": 0.012496,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.786865,
+    "right_brow_raise": 0.850219,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": -0.74536,
+    "left_brow_outer_vertical": -0.603105,
+    "right_brow_inner_vertical": -0.745282,
+    "right_brow_outer_vertical": -0.436092,
+    "brow_inner_pull": 0.001183,
+    "jaw_open": 0.976573
+  },
+  "blendshapes": {
+    "browInnerUp": 0.74551809,
+    "browOuterUpLeft": 0.60326308,
+    "jawOpen": 0.52930343,
+    "browOuterUpRight": 0.4363288,
+    "eyeLookUpRight": 0.2960805,
+    "eyeLookUpLeft": 0.28337535,
+    "mouthFrownRight": 0.27273288,
+    "mouthFrownLeft": 0.24565385,
+    "eyeLookInRight": 0.16221553,
+    "eyeLookOutLeft": 0.14952135,
+    "eyeSquintLeft": 0.1477267,
+    "mouthShrugLower": 0.10488798
+  }
+}

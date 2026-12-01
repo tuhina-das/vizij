@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/older_woman_ecstatic_delight_wide_open_mouth_smile_eyebrows_lifted_high_eyes_bright_and_wide_s1.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 1.0,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": 0.590666,
+    "rig/quori_latest/propsrig/mouth/sideud/value": 0.906059,
+    "rig/quori_latest/propsrig/mouth/translation/y": 0.5873,
+    "rig/quori_latest/mouth/smile": 0.910181,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.0018,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.0018,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.0018,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.0018,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.142304,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.09819,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.142304,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.081113,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.142304,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.108151,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.142304,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.071152,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.141792,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

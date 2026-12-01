@@ -1,0 +1,53 @@
+{
+  "expression": "Concerned",
+  "variant": 2,
+  "prompt": "middle-aged man, anxious concern, brows pinched upward in the middle, tense furrowed forehead, mouth slightly open",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.094
+    },
+    {
+      "seed": 1,
+      "score": 1.131
+    },
+    {
+      "seed": 2,
+      "score": 1.054
+    }
+  ],
+  "features": {
+    "mouth_open": 0.018524,
+    "smile": 0.000188,
+    "frown": 0.051475,
+    "surprise": 0.009997,
+    "fear": 0.006753,
+    "disgust": 0.007489,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.723587,
+    "right_brow_raise": 0.668056,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.186013,
+    "left_brow_outer_vertical": 0.153681,
+    "right_brow_inner_vertical": 0.191339,
+    "right_brow_outer_vertical": 0.151785,
+    "brow_inner_pull": 0.958081,
+    "jaw_open": 0.022544
+  },
+  "blendshapes": {
+    "eyeLookInRight": 0.66226166,
+    "eyeLookOutLeft": 0.65220165,
+    "eyeSquintLeft": 0.48320279,
+    "eyeSquintRight": 0.37805083,
+    "eyeLookUpRight": 0.20678675,
+    "eyeLookUpLeft": 0.20102346,
+    "browDownRight": 0.19161612,
+    "browDownLeft": 0.18629019,
+    "mouthPressLeft": 0.18176711,
+    "mouthRollLower": 0.17301776,
+    "eyeBlinkLeft": 0.07376765,
+    "eyeBlinkRight": 0.05906651
+  }
+}

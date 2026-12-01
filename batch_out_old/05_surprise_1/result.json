@@ -1,0 +1,53 @@
+{
+  "expression": "Surprise",
+  "variant": 1,
+  "prompt": "young woman, shocked, eyebrows raised extremely high with a wrinkled forehead, eyes wide open showing white above the iris, jaw dropped, mouth open in a round O",
+  "seed": 1,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 1.186
+    },
+    {
+      "seed": 1,
+      "score": 1.588
+    },
+    {
+      "seed": 2,
+      "score": 0.889
+    }
+  ],
+  "features": {
+    "mouth_open": 1.0,
+    "smile": 0.242265,
+    "frown": 0.005422,
+    "surprise": 0.210365,
+    "fear": 0.016261,
+    "disgust": 0.001656,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.707169,
+    "right_brow_raise": 0.73229,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.000856,
+    "left_brow_outer_vertical": -0.353167,
+    "right_brow_inner_vertical": 0.006483,
+    "right_brow_outer_vertical": -0.117604,
+    "brow_inner_pull": 0.067401,
+    "jaw_open": 1.0
+  },
+  "blendshapes": {
+    "mouthLowerDownLeft": 0.79229474,
+    "mouthLowerDownRight": 0.76517183,
+    "mouthUpperUpRight": 0.50673538,
+    "eyeSquintRight": 0.44958606,
+    "mouthUpperUpLeft": 0.42468864,
+    "browOuterUpLeft": 0.36102051,
+    "eyeSquintLeft": 0.35739842,
+    "eyeLookOutLeft": 0.29821154,
+    "eyeLookInRight": 0.29728356,
+    "mouthSmileRight": 0.2663306,
+    "mouthSmileLeft": 0.21819921,
+    "jawOpen": 0.21036483
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/one_middle_aged_man_alone_screaming_in_fear_mouth_stretched_wide_open_wide_panicked_eyes_brows_high_and_pinched_together_tense_neck_s1.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 1.0,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": 0.009707,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.001123,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.010624,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.010872,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.010872,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.010872,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.010872,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.006337,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.004373,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.006337,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.003612,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.006337,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.004816,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.006337,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.003168,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

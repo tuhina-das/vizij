@@ -1,0 +1,26 @@
+{
+  "robot": "hugo",
+  "schema_version": 2,
+  "mapping_status": "provisional-derived-from-quori",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/middle_aged_man_heartbroken_crying_eyes_squeezed_brows_knotted_upward_in_the_middle_mouth_open_and_pulled_down_at_the_corners_tears_on_the_cheeks.features.json",
+  "controls": {
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": 0.202473,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": -0.034341,
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": -0.123014,
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": -0.123202,
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": -0.047519,
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": -0.047519,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": -0.047519,
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": -0.047519,
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": 0.724923,
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": 0.500197,
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": 0.724923,
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": 0.413206,
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": 0.724923,
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": 0.550941,
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": 0.724923,
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": 0.362461,
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}

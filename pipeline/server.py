@@ -22,7 +22,7 @@ from pydantic import BaseModel, Field
 from generate_faces import load_pipeline, safe_name
 from process_faces import process_image
 from robot_mappings import load_mappings
-from text_to_faces import NEGATIVE, build_prompt
+from generate_faces import GUIDANCE_SCALE, build_negative_prompt, build_prompt
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs" / "gen_images_final"
@@ -79,7 +79,8 @@ def run_job(job: dict, req: Req) -> None:
 
             image = pipe(
                 build_prompt(req.expression),
-                negative_prompt=NEGATIVE,
+                negative_prompt=build_negative_prompt(req.expression),
+                guidance_scale=GUIDANCE_SCALE,
                 width=1024,
                 height=1024,
                 num_inference_steps=req.steps,

@@ -1,0 +1,56 @@
+{
+  "expression": "Sad",
+  "variant": 2,
+  "prompt": "one middle-aged man alone, heartbroken crying, eyes squeezed, brows knotted upward in the middle, mouth open and pulled down at the corners, tears on the cheeks",
+  "seed": 2,
+  "candidates": [
+    {
+      "seed": 0,
+      "score": 0.234,
+      "faces": null
+    },
+    {
+      "seed": 1,
+      "score": 0.028,
+      "faces": null
+    },
+    {
+      "seed": 2,
+      "score": 0.486,
+      "faces": null
+    }
+  ],
+  "features": {
+    "mouth_open": 0.008541,
+    "smile": 3e-06,
+    "frown": 0.003337,
+    "surprise": 0.026859,
+    "fear": 0.009768,
+    "disgust": 0.063625,
+    "left_eye_openness": 1.0,
+    "right_eye_openness": 1.0,
+    "left_brow_raise": 0.534439,
+    "right_brow_raise": 0.533795,
+    "brow_furrow": 0.0,
+    "left_brow_inner_vertical": 0.548059,
+    "left_brow_outer_vertical": 0.548577,
+    "right_brow_inner_vertical": 0.541,
+    "right_brow_outer_vertical": 0.541657,
+    "brow_inner_pull": 1.0,
+    "jaw_open": 0.009727
+  },
+  "blendshapes": {
+    "browDownLeft": 0.55051202,
+    "browDownRight": 0.54345322,
+    "eyeSquintLeft": 0.38452667,
+    "mouthRollLower": 0.34222561,
+    "eyeSquintRight": 0.21664722,
+    "mouthRollUpper": 0.17683722,
+    "eyeLookUpRight": 0.17653546,
+    "eyeLookOutLeft": 0.16688634,
+    "eyeLookUpLeft": 0.15293743,
+    "mouthShrugLower": 0.14146733,
+    "eyeLookInRight": 0.09486596,
+    "mouthPucker": 0.06362491
+  }
+}

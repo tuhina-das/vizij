@@ -1,0 +1,27 @@
+{
+  "robot": "quori",
+  "schema_version": 2,
+  "mapping_status": "provisional",
+  "source": "/Users/tuhinadas/vizij-web/pipeline/outputs/gen_images_final/one_middle_aged_man_alone_screaming_in_fear_mouth_stretched_wide_open_wide_panicked_eyes_brows_high_and_pinched_together_tense_neck_s1.features.json",
+  "controls": {
+    "rig/quori_latest/propsrig/mouth/jawud/value": 1.0,
+    "rig/quori_latest/propsrig/mouth/sidewide/value": 0.009707,
+    "rig/quori_latest/propsrig/mouth/sideud/value": -0.001123,
+    "rig/quori_latest/propsrig/mouth/translation/y": -0.010624,
+    "rig/quori_latest/mouth/smile": 0.023774,
+    "rig/quori_latest/propsrig/mouth/ltsneer/value": -0.010872,
+    "rig/quori_latest/propsrig/mouth/lbsneer/value": -0.010872,
+    "rig/quori_latest/propsrig/mouth/rtsneer/value": -0.010872,
+    "rig/quori_latest/propsrig/mouth/rbsneer/value": -0.010872,
+    "rig/quori_latest/brow/lbrow_inud/value": 0.006337,
+    "rig/quori_latest/brow/lbrow_inlr/value": 0.004373,
+    "rig/quori_latest/brow/lbrow_midud/value": 0.006337,
+    "rig/quori_latest/brow/lbrow_outud/value": 0.003612,
+    "rig/quori_latest/brow/rbrow_inud/value": 0.006337,
+    "rig/quori_latest/brow/rbrow_inlr/value": 0.004816,
+    "rig/quori_latest/brow/rbrow_midud/value": 0.006337,
+    "rig/quori_latest/brow/rbrow_outud/value": 0.003168,
+    "rig/quori_latest/propsrig/ltlid/lidcurve/value": 0.0,
+    "rig/quori_latest/propsrig/rtlid/lidcurve/value": 0.0
+  }
+}
