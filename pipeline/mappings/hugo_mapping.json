@@ -3,78 +3,24 @@
   "status": "provisional-derived-from-quori",
   "description": "Derived from quori_mapping.json with face prefix swapped to hugo_latest_blender_export. Ranges and scales are Quori's; calibrate against Hugo.",
   "ranges": {
-    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": [
-      0.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": [
-      -2.0,
-      2.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": [
-      -1.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": [
-      0.0,
-      1.0
-    ],
-    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": [
-      0.0,
-      1.0
-    ]
+    "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": [0.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sidewide/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/lbrow_inud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/lbrow_inlr/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/lbrow_midud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/lbrow_outud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/rbrow_inud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/rbrow_inlr/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/sideud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/translation/y": [-2.0, 2.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/ltsneer/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/lbsneer/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rtsneer/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/mouth/rbsneer/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/rbrow_midud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/brow/rbrow_outud/value": [-1.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/ltlid/lidcurve/value": [0.0, 1.0],
+    "rig/hugo_latest_blender_export/propsrig/rtlid/lidcurve/value": [0.0, 1.0]
   },
   "targets": {
     "rig/hugo_latest_blender_export/propsrig/mouth/jawud/value": [

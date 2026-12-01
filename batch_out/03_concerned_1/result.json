@@ -22,7 +22,7 @@
   ],
   "features": {
     "mouth_open": 0.014771,
-    "smile": 6e-06,
+    "smile": 6e-6,
     "frown": 0.046954,
     "surprise": 0.040116,
     "fear": 0.029053,
